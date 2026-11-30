@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-01",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.2 Astra": 62.2,
@@ -15,6 +15,7 @@
   "Kimi K3.1 Pro": 46.6,
   "Muse Wonder": 43.7,
   "Qwen4 Max": 42.8,
+  "Step 5": 40.4,
   "Claude Haiku 5.5": 36.5,
   "Muse Ember": 36.1,
   "Grok 4.7": 35.4,
@@ -54,6 +55,7 @@
   "Nemotron 3 Ultra 550B A55B": 11.8,
   "Gemini 3.5 Flash-Lite": 11.7,
   "K2 Horizon 7B": 10.6,
+  "Mi:dm K 3.0 Pro": 10.6,
   "A.X-K2": 9.0,
   "K2 Horizon 3.7B": 8.0,
   "K-EXAONE 2.0": 7.6,
