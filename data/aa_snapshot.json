@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.2 Astra": 62.2,
@@ -16,6 +16,7 @@
   "Muse Wonder": 43.7,
   "Qwen4 Max": 42.8,
   "Step 5": 40.4,
+  "Amazon Ergo": 37.9,
   "Claude Haiku 5.5": 36.5,
   "Muse Ember": 36.1,
   "Grok 4.7": 35.4,
@@ -27,7 +28,6 @@
   "MiMo-V2.6-Pro": 29.9,
   "Ling 3.1 Flash 1019": 29.7,
   "MiniMax-M3.1-Flash": 29.1,
-  "Step 5 Preview": 28.5,
   "Qwen3.8-Flash-Next": 28.5,
   "GPT-6 Luna": 27.9,
   "JoyAI-VL-Preview": 27.9,
