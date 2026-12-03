@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.2 Astra": 62.2,
@@ -16,7 +16,7 @@
   "Muse Wonder": 43.7,
   "Qwen4 Max": 42.8,
   "Step 5": 40.4,
-  "Amazon Ergo": 37.9,
+  "Amazon Ergo": 38.0,
   "Claude Haiku 5.5": 36.5,
   "Muse Ember": 36.1,
   "Grok 4.7": 35.4,
