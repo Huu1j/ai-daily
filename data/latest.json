@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "stats": "3 条要闻 · 26 篇论文 · 12 个模型",
+ "date": "2026-12-05",
+ "stats": "8 条要闻 · 25 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,141 +45,172 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
+  "the_batch": {
+   "name": "The Batch",
+   "url": "https://www.deeplearning.ai/the-batch",
+   "issue": 382,
+   "issue_url": "https://www.deeplearning.ai/the-batch/issue-382",
+   "headline": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+   "blurb": "",
+   "date": "2026-12-04",
+   "articles": [
+    {
+     "title": "Astra Returns After Safety Concerns",
+     "url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns"
+    },
+    {
+     "title": "Mathematical Hurdle Falls to Claude",
+     "url": "https://www.deeplearning.ai/the-batch/mathematical-hurdle-falls-to-claude"
+    },
+    {
+     "title": "Learn More About AI With Data Points!",
+     "url": "https://www.deeplearning.ai/the-batch/learn-more-about-ai-with-data-points"
+    },
+    {
+     "title": "Major Flaw in Java Found Using Codex",
+     "url": "https://www.deeplearning.ai/the-batch/major-flaw-in-java-found-using-codex"
+    },
+    {
+     "title": "Measuring Real Behavior in AI Videos",
+     "url": "https://www.deeplearning.ai/the-batch/measuring-real-behavior-in-ai-videos"
+    }
+   ]
+  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.05086",
-     "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-     "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a d…",
-     "upvotes": 38,
-     "comments": 1,
-     "authors": "Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo 等 10 人",
-     "org": "naver-ai",
-     "url": "https://huggingface.co/papers/2612.05086",
-     "arxiv": "https://arxiv.org/abs/2612.05086"
+     "id": "2612.06322",
+     "title": "Agentic Geometric Perception",
+     "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in …",
+     "upvotes": 75,
+     "comments": 2,
+     "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su 等 16 人",
+     "org": "nvidia",
+     "url": "https://huggingface.co/papers/2612.06322",
+     "arxiv": "https://arxiv.org/abs/2612.06322"
     },
     {
-     "id": "2612.05396",
-     "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-     "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark …",
-     "upvotes": 15,
-     "comments": 1,
-     "authors": "Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen 等 6 人",
-     "org": "meituan-longcat",
-     "url": "https://huggingface.co/papers/2612.05396",
-     "arxiv": "https://arxiv.org/abs/2612.05396"
+     "id": "2612.05524",
+     "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+     "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow…",
+     "upvotes": 48,
+     "comments": 2,
+     "authors": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu 等 18 人",
+     "org": "nvidia",
+     "url": "https://huggingface.co/papers/2612.05524",
+     "arxiv": "https://arxiv.org/abs/2612.05524"
     },
     {
-     "id": "2612.05675",
-     "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-     "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence unders…",
-     "upvotes": 15,
-     "comments": 1,
-     "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang 等 16 人",
-     "org": "google",
-     "url": "https://huggingface.co/papers/2612.05675",
-     "arxiv": "https://arxiv.org/abs/2612.05675"
+     "id": "2612.05163",
+     "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+     "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how t…",
+     "upvotes": 39,
+     "comments": 2,
+     "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu 等 10 人",
+     "org": "xpeng-robotics",
+     "url": "https://huggingface.co/papers/2612.05163",
+     "arxiv": "https://arxiv.org/abs/2612.05163"
     },
     {
-     "id": "2612.05654",
-     "title": "TensorLean: Formal Verification of Production GPU Kernels",
-     "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness a…",
-     "upvotes": 8,
-     "comments": 1,
-     "authors": "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
-     "org": "columbia",
-     "url": "https://huggingface.co/papers/2612.05654",
-     "arxiv": "https://arxiv.org/abs/2612.05654"
+     "id": "2612.06137",
+     "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+     "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false ala…",
+     "upvotes": 36,
+     "comments": 2,
+     "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao 等 13 人",
+     "org": "SparkShieldLab",
+     "url": "https://huggingface.co/papers/2612.06137",
+     "arxiv": "https://arxiv.org/abs/2612.06137"
     },
     {
-     "id": "2612.06312",
-     "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-     "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typica…",
-     "upvotes": 3,
+     "id": "2612.06310",
+     "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+     "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates …",
+     "upvotes": 30,
      "comments": 1,
-     "authors": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
-     "org": "PLAN-Lab",
-     "url": "https://huggingface.co/papers/2612.06312",
-     "arxiv": "https://arxiv.org/abs/2612.06312"
+     "authors": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
+     "org": "cornell",
+     "url": "https://huggingface.co/papers/2612.06310",
+     "arxiv": "https://arxiv.org/abs/2612.06310"
     },
     {
-     "id": "2612.06314",
-     "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-     "summary": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing …",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar 等 5 人",
-     "org": "google",
-     "url": "https://huggingface.co/papers/2612.06314",
-     "arxiv": "https://arxiv.org/abs/2612.06314"
+     "id": "2612.05986",
+     "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+     "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state …",
+     "upvotes": 23,
+     "comments": 2,
+     "authors": "Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu 等 31 人",
+     "org": "acvlab",
+     "url": "https://huggingface.co/papers/2612.05986",
+     "arxiv": "https://arxiv.org/abs/2612.05986"
     },
     {
-     "id": "2612.04946",
-     "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
-     "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often f…",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Qingyao Li, Xinyi Dai, Di Yin, Xing Sun 等 7 人",
-     "org": "SJTU",
-     "url": "https://huggingface.co/papers/2612.04946",
-     "arxiv": "https://arxiv.org/abs/2612.04946"
+     "id": "2612.05210",
+     "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+     "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost …",
+     "upvotes": 19,
+     "comments": 2,
+     "authors": "Yuye Li, Liulei Li, Ruoyu Qi, Guanghui Ren 等 6 人",
+     "org": "zju",
+     "url": "https://huggingface.co/papers/2612.05210",
+     "arxiv": "https://arxiv.org/abs/2612.05210"
     },
     {
-     "id": "2612.03383",
-     "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
-     "summary": "End-to-end document layout analysis jointly performs element localization and reading-order prediction (ROP) within a single forward pass and has attracted attention for its simplicity and efficiency. ROP, as a critical …",
-     "upvotes": 1,
+     "id": "2612.05233",
+     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+     "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We …",
+     "upvotes": 17,
+     "comments": 2,
+     "authors": "Marco Garosi, Niccolò Biondi, Tatiana Tommasi, Massimiliano Mancini 等 5 人",
+     "org": "MHUGLab",
+     "url": "https://huggingface.co/papers/2612.05233",
+     "arxiv": "https://arxiv.org/abs/2612.05233"
+    },
+    {
+     "id": "2612.05501",
+     "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+     "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive rad…",
+     "upvotes": 14,
      "comments": 1,
-     "authors": "Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao 等 11 人",
+     "authors": "Merav Keidar, Tzofi Klinghoffer, Tomer Borreda, Or Litany",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.03383",
-     "arxiv": "https://arxiv.org/abs/2612.03383"
+     "url": "https://huggingface.co/papers/2612.05501",
+     "arxiv": "https://arxiv.org/abs/2612.05501"
     },
     {
-     "id": "2612.05410",
-     "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
-     "summary": "Most text-to-speech systems are trained on read speech and sound like it: even, clean and a little too perfect. People talking to each other pause, hesitate, speed up and change pitch, and these habits are learned most e…",
-     "upvotes": 1,
+     "id": "2612.05810",
+     "title": "Probabilistic Transformers for Generative Models",
+     "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate …",
+     "upvotes": 13,
      "comments": 1,
-     "authors": "Bagzhan Karl",
-     "org": "manifestro",
-     "url": "https://huggingface.co/papers/2612.05410",
-     "arxiv": "https://arxiv.org/abs/2612.05410"
+     "authors": "Hyunsoo Lee, Jihwan Kim, Sanghyeok Chu, Jin Young Choi 等 6 人",
+     "org": "SeoulNatlUniv",
+     "url": "https://huggingface.co/papers/2612.05810",
+     "arxiv": "https://arxiv.org/abs/2612.05810"
     },
     {
-     "id": "2612.05164",
-     "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
-     "summary": "Advancements in multimodal large language models (MLLMs) have sparked growing interest in their ability to perform long-horizon agentic tasks, with an increasing demand for rigorous evaluation of frontier agents over ext…",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Xiaoran Shang, Zhenyu Wu, Zonglin Li, Tianyao Cai 等 8 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.05164",
-     "arxiv": "https://arxiv.org/abs/2612.05164"
+     "id": "2612.06318",
+     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+     "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabli…",
+     "upvotes": 11,
+     "comments": 2,
+     "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin 等 6 人",
+     "org": "NYCU",
+     "url": "https://huggingface.co/papers/2612.06318",
+     "arxiv": "https://arxiv.org/abs/2612.06318"
     },
     {
-     "id": "2612.05048",
-     "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
-     "summary": "Modern AI increasingly relies on language model agents that solve tasks by iteratively generating and editing code. Repeatedly producing long code blocks makes token-by-token decoding a major latency bottleneck. Speculat…",
-     "upvotes": 1,
-     "comments": 0,
-     "authors": "Haoyang Su, Weiran Huang",
+     "id": "2612.04874",
+     "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+     "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failu…",
+     "upvotes": 9,
+     "comments": 2,
+     "authors": "Zaid Khan, Joykirat Singh, Runchu Tian, Justin Chih-Yao Chen 等 8 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.05048",
-     "arxiv": "https://arxiv.org/abs/2612.05048"
-    },
-    {
-     "id": "2612.05439",
-     "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-     "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air,…",
-     "upvotes": 0,
-     "comments": 1,
-     "authors": "Lan Luo, Haojia Wei, Jue Chen, Ziqi Ye 等 7 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.05439",
-     "arxiv": "https://arxiv.org/abs/2612.05439"
+     "url": "https://huggingface.co/papers/2612.04874",
+     "arxiv": "https://arxiv.org/abs/2612.04874"
     }
    ],
    "date": "2026-12-03",
@@ -190,19 +221,11 @@
    "url": "https://arxiv.org/list/cs.AI/recent",
    "papers": [
     {
-     "id": "2612.06322",
-     "title": "Agentic Geometric Perception",
+     "id": "2612.06312",
+     "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
      "authors": "",
-     "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception…",
-     "url": "https://arxiv.org/abs/2612.06322v1",
-     "date": "2026-12-03"
-    },
-    {
-     "id": "2612.06318",
-     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-     "authors": "",
-     "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapol…",
-     "url": "https://arxiv.org/abs/2612.06318v1",
+     "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive…",
+     "url": "https://arxiv.org/abs/2612.06312v1",
      "date": "2026-12-03"
     },
     {
@@ -431,15 +454,15 @@
      "open": false
     },
     {
-     "name": "Kimi K3.1 Pro",
-     "family": "Kimi K3.1 Pro",
-     "creator": "Kimi",
-     "intelligence": 46.6,
-     "price_in": 2,
-     "price_out": 10,
+     "name": "MiniMax-M4",
+     "family": "MiniMax-M4",
+     "creator": "MiniMax",
+     "intelligence": 46.7,
+     "price_in": 0.8,
+     "price_out": 3.1,
      "tps": null,
      "context": 1000000,
-     "open": true
+     "open": false
     }
    ],
    "all": [
@@ -565,6 +588,17 @@
      "open": false
     },
     {
+     "name": "MiniMax-M4",
+     "family": "MiniMax-M4",
+     "creator": "MiniMax",
+     "intelligence": 46.7,
+     "price_in": 0.8,
+     "price_out": 3.1,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
      "name": "Kimi K3.1 Pro",
      "family": "Kimi K3.1 Pro",
      "creator": "Kimi",
@@ -595,6 +629,17 @@
      "price_out": 4.5,
      "tps": null,
      "context": 983616,
+     "open": false
+    },
+    {
+     "name": "GLM-5.4 (Max)",
+     "family": "GLM-5.4",
+     "creator": "Z AI",
+     "intelligence": 41.7,
+     "price_in": 1.4,
+     "price_out": 4.4,
+     "tps": null,
+     "context": 1000000,
      "open": false
     },
     {
@@ -670,17 +715,6 @@
      "intelligence": 32.4,
      "price_in": 0.3,
      "price_out": 1.2,
-     "tps": null,
-     "context": 1000000,
-     "open": true
-    },
-    {
-     "name": "GLM-5.3 (Max)",
-     "family": "GLM-5.3",
-     "creator": "Z AI",
-     "intelligence": 31.6,
-     "price_in": 1.4,
-     "price_out": 4.4,
      "tps": null,
      "context": 1000000,
      "open": true
@@ -903,17 +937,6 @@
      "price_out": 0.5,
      "tps": null,
      "context": 1024000,
-     "open": true
-    },
-    {
-     "name": "MiniMax-M3",
-     "family": "MiniMax-M3",
-     "creator": "MiniMax",
-     "intelligence": 19.0,
-     "price_in": 0.3,
-     "price_out": 1.2,
-     "tps": null,
-     "context": 1000000,
      "open": true
     },
     {
