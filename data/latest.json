@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "stats": "8 条要闻 · 25 篇论文 · 12 个模型",
+ "date": "2026-12-06",
+ "stats": "3 条要闻 · 25 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,37 +45,6 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
-  "the_batch": {
-   "name": "The Batch",
-   "url": "https://www.deeplearning.ai/the-batch",
-   "issue": 382,
-   "issue_url": "https://www.deeplearning.ai/the-batch/issue-382",
-   "headline": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-   "blurb": "",
-   "date": "2026-12-04",
-   "articles": [
-    {
-     "title": "Astra Returns After Safety Concerns",
-     "url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns"
-    },
-    {
-     "title": "Mathematical Hurdle Falls to Claude",
-     "url": "https://www.deeplearning.ai/the-batch/mathematical-hurdle-falls-to-claude"
-    },
-    {
-     "title": "Learn More About AI With Data Points!",
-     "url": "https://www.deeplearning.ai/the-batch/learn-more-about-ai-with-data-points"
-    },
-    {
-     "title": "Major Flaw in Java Found Using Codex",
-     "url": "https://www.deeplearning.ai/the-batch/major-flaw-in-java-found-using-codex"
-    },
-    {
-     "title": "Measuring Real Behavior in AI Videos",
-     "url": "https://www.deeplearning.ai/the-batch/measuring-real-behavior-in-ai-videos"
-    }
-   ]
-  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
@@ -84,8 +53,8 @@
      "id": "2612.06322",
      "title": "Agentic Geometric Perception",
      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in …",
-     "upvotes": 75,
-     "comments": 2,
+     "upvotes": 78,
+     "comments": 3,
      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su 等 16 人",
      "org": "nvidia",
      "url": "https://huggingface.co/papers/2612.06322",
@@ -95,7 +64,7 @@
      "id": "2612.05524",
      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
      "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow…",
-     "upvotes": 48,
+     "upvotes": 49,
      "comments": 2,
      "authors": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu 等 18 人",
      "org": "nvidia",
@@ -106,7 +75,7 @@
      "id": "2612.05163",
      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
      "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how t…",
-     "upvotes": 39,
+     "upvotes": 40,
      "comments": 2,
      "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu 等 10 人",
      "org": "xpeng-robotics",
@@ -117,7 +86,7 @@
      "id": "2612.06137",
      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
      "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false ala…",
-     "upvotes": 36,
+     "upvotes": 38,
      "comments": 2,
      "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao 等 13 人",
      "org": "SparkShieldLab",
@@ -128,8 +97,8 @@
      "id": "2612.06310",
      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
      "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates …",
-     "upvotes": 30,
-     "comments": 1,
+     "upvotes": 34,
+     "comments": 5,
      "authors": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
      "org": "cornell",
      "url": "https://huggingface.co/papers/2612.06310",
@@ -147,6 +116,17 @@
      "arxiv": "https://arxiv.org/abs/2612.05986"
     },
     {
+     "id": "2612.05233",
+     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+     "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We …",
+     "upvotes": 19,
+     "comments": 2,
+     "authors": "Marco Garosi, Niccolò Biondi, Tatiana Tommasi, Massimiliano Mancini 等 5 人",
+     "org": "MHUGLab",
+     "url": "https://huggingface.co/papers/2612.05233",
+     "arxiv": "https://arxiv.org/abs/2612.05233"
+    },
+    {
      "id": "2612.05210",
      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
      "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost …",
@@ -158,22 +138,11 @@
      "arxiv": "https://arxiv.org/abs/2612.05210"
     },
     {
-     "id": "2612.05233",
-     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-     "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We …",
-     "upvotes": 17,
-     "comments": 2,
-     "authors": "Marco Garosi, Niccolò Biondi, Tatiana Tommasi, Massimiliano Mancini 等 5 人",
-     "org": "MHUGLab",
-     "url": "https://huggingface.co/papers/2612.05233",
-     "arxiv": "https://arxiv.org/abs/2612.05233"
-    },
-    {
      "id": "2612.05501",
      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
      "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive rad…",
-     "upvotes": 14,
-     "comments": 1,
+     "upvotes": 15,
+     "comments": 2,
      "authors": "Merav Keidar, Tzofi Klinghoffer, Tomer Borreda, Or Litany",
      "org": "",
      "url": "https://huggingface.co/papers/2612.05501",
@@ -183,8 +152,8 @@
      "id": "2612.05810",
      "title": "Probabilistic Transformers for Generative Models",
      "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate …",
-     "upvotes": 13,
-     "comments": 1,
+     "upvotes": 14,
+     "comments": 2,
      "authors": "Hyunsoo Lee, Jihwan Kim, Sanghyeok Chu, Jin Young Choi 等 6 人",
      "org": "SeoulNatlUniv",
      "url": "https://huggingface.co/papers/2612.05810",
@@ -194,7 +163,7 @@
      "id": "2612.06318",
      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabli…",
-     "upvotes": 11,
+     "upvotes": 12,
      "comments": 2,
      "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin 等 6 人",
      "org": "NYCU",
@@ -205,7 +174,7 @@
      "id": "2612.04874",
      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failu…",
-     "upvotes": 9,
+     "upvotes": 10,
      "comments": 2,
      "authors": "Zaid Khan, Joykirat Singh, Runchu Tian, Justin Chih-Yao Chen 等 8 人",
      "org": "",
@@ -707,6 +676,17 @@
      "tps": null,
      "context": 1048576,
      "open": true
+    },
+    {
+     "name": "Ling 3.2 Flash",
+     "family": "Ling 3.2 Flash",
+     "creator": "InclusionAI",
+     "intelligence": 32.7,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1048576,
+     "open": false
     },
     {
      "name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -1281,7 +1261,7 @@
      "open": true
     }
    ],
-   "total_models": 74
+   "total_models": 75
   },
   "alphaxiv": {
    "name": "alphaXiv",

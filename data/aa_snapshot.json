@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.2 Astra": 62.2,
@@ -23,6 +23,7 @@
   "Muse Ember": 36.1,
   "Grok 4.7": 35.4,
   "Tencent Hy4": 34.6,
+  "Ling 3.2 Flash": 32.7,
   "DeepSeek V4.1 Flash 1017": 32.4,
   "ERNIE 5.5 Flash Preview": 31.3,
   "Inkling 2 Small": 30.7,
