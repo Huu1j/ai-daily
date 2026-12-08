@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "stats": "3 条要闻 · 25 篇论文 · 12 个模型",
+ "date": "2026-12-09",
+ "stats": "3 条要闻 · 27 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -50,139 +50,139 @@
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.07395",
-     "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-     "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-unit…",
-     "upvotes": 44,
-     "comments": 2,
-     "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu 等 23 人",
-     "org": "MiniMaxAI",
-     "url": "https://huggingface.co/papers/2612.07395",
-     "arxiv": "https://arxiv.org/abs/2612.07395"
+     "id": "2612.11222",
+     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+     "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never …",
+     "upvotes": 100,
+     "comments": 3,
+     "authors": "Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung 等 9 人",
+     "org": "naver-ai",
+     "url": "https://huggingface.co/papers/2612.11222",
+     "arxiv": "https://arxiv.org/abs/2612.11222"
     },
     {
-     "id": "2612.07890",
-     "title": "CodeV: Taming Video Generation via Agentic Coding",
-     "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, …",
-     "upvotes": 36,
-     "comments": 2,
-     "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang 等 10 人",
-     "org": "tencent",
-     "url": "https://huggingface.co/papers/2612.07890",
-     "arxiv": "https://arxiv.org/abs/2612.07890"
+     "id": "2612.11533",
+     "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+     "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency tha…",
+     "upvotes": 56,
+     "comments": 4,
+     "authors": "Haiquan Lu, Zigeng Chen, Xinchao Wang",
+     "org": "NationalUniversityofSingapore",
+     "url": "https://huggingface.co/papers/2612.11533",
+     "arxiv": "https://arxiv.org/abs/2612.11533"
     },
     {
-     "id": "2612.07628",
-     "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-     "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald…",
-     "upvotes": 27,
+     "id": "2612.11007",
+     "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+     "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer o…",
+     "upvotes": 31,
      "comments": 1,
-     "authors": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
-     "org": "SeoulNatlUniv",
-     "url": "https://huggingface.co/papers/2612.07628",
-     "arxiv": "https://arxiv.org/abs/2612.07628"
+     "authors": "Yichen Liu, Guodong Lv, Yintianrun Zhang, Quanwei Zhang 等 12 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.11007",
+     "arxiv": "https://arxiv.org/abs/2612.11007"
     },
     {
-     "id": "2612.07271",
-     "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-     "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes sa…",
+     "id": "2612.02290",
+     "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+     "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evo…",
+     "upvotes": 29,
+     "comments": 1,
+     "authors": "Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov 等 17 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.02290",
+     "arxiv": "https://arxiv.org/abs/2612.02290"
+    },
+    {
+     "id": "2612.10531",
+     "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+     "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14…",
+     "upvotes": 21,
+     "comments": 1,
+     "authors": "Ruoliu Yang, Baiang Li, Xin Lin, Wei Xiong 等 5 人",
+     "org": "princetonu",
+     "url": "https://huggingface.co/papers/2612.10531",
+     "arxiv": "https://arxiv.org/abs/2612.10531"
+    },
+    {
+     "id": "2612.10354",
+     "title": "Nanolize Code with Agents",
+     "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to h…",
+     "upvotes": 17,
+     "comments": 1,
+     "authors": "Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren 等 14 人",
+     "org": "nvidia",
+     "url": "https://huggingface.co/papers/2612.10354",
+     "arxiv": "https://arxiv.org/abs/2612.10354"
+    },
+    {
+     "id": "2612.10884",
+     "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+     "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization…",
      "upvotes": 16,
      "comments": 1,
-     "authors": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi 等 15 人",
-     "org": "Qwen",
-     "url": "https://huggingface.co/papers/2612.07271",
-     "arxiv": "https://arxiv.org/abs/2612.07271"
+     "authors": "Dongyang Fan, Alex Gronskiy, JP Vasseur, Besmira Nushi",
+     "org": "nvidia",
+     "url": "https://huggingface.co/papers/2612.10884",
+     "arxiv": "https://arxiv.org/abs/2612.10884"
     },
     {
-     "id": "2612.07941",
-     "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-     "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, callin…",
-     "upvotes": 12,
+     "id": "2612.11709",
+     "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+     "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) …",
+     "upvotes": 13,
      "comments": 1,
-     "authors": "Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang 等 7 人",
-     "org": "kaist-ai",
-     "url": "https://huggingface.co/papers/2612.07941",
-     "arxiv": "https://arxiv.org/abs/2612.07941"
+     "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei, Yanjun Guo 等 8 人",
+     "org": "PolyUHK",
+     "url": "https://huggingface.co/papers/2612.11709",
+     "arxiv": "https://arxiv.org/abs/2612.11709"
     },
     {
-     "id": "2612.06851",
-     "title": "Asynchronous Agentic Poisoning",
-     "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from pre…",
-     "upvotes": 11,
+     "id": "2612.10424",
+     "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+     "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Althou…",
+     "upvotes": 13,
      "comments": 1,
-     "authors": "Guangnian Wan, Shizun Wang, Qi Li, Xinchao Wang",
+     "authors": "Keda Tao, Yuxuan Wang, Zhenghao Xing, Minghao Han 等 11 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.06851",
-     "arxiv": "https://arxiv.org/abs/2612.06851"
+     "url": "https://huggingface.co/papers/2612.10424",
+     "arxiv": "https://arxiv.org/abs/2612.10424"
     },
     {
-     "id": "2612.07331",
-     "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-     "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknow…",
-     "upvotes": 7,
+     "id": "2612.11071",
+     "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+     "summary": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone. We introduce LynnReal…",
+     "upvotes": 9,
      "comments": 1,
-     "authors": "Keuntae Kim, Yong Suk Choi",
-     "org": "hanyang-university",
-     "url": "https://huggingface.co/papers/2612.07331",
-     "arxiv": "https://arxiv.org/abs/2612.07331"
+     "authors": "Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang 等 6 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.11071",
+     "arxiv": "https://arxiv.org/abs/2612.11071"
     },
     {
-     "id": "2611.02509",
-     "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-     "summary": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can pass on unwanted tr…",
-     "upvotes": 7,
+     "id": "2612.11034",
+     "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+     "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in …",
+     "upvotes": 8,
      "comments": 1,
-     "authors": "Keuntae Kim, Yong Suk Choi",
-     "org": "Hanyang-University1",
-     "url": "https://huggingface.co/papers/2611.02509",
-     "arxiv": "https://arxiv.org/abs/2611.02509"
+     "authors": "Tianyi Zhang, Jinxi Li, Jianing Chen, Yafei Yang 等 8 人",
+     "org": "PolyUHK",
+     "url": "https://huggingface.co/papers/2612.11034",
+     "arxiv": "https://arxiv.org/abs/2612.11034"
     },
     {
-     "id": "2612.07985",
-     "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-     "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feat…",
-     "upvotes": 3,
-     "comments": 1,
-     "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys 等 5 人",
-     "org": "ETH-CVG",
-     "url": "https://huggingface.co/papers/2612.07985",
-     "arxiv": "https://arxiv.org/abs/2612.07985"
-    },
-    {
-     "id": "2612.06960",
-     "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
-     "summary": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language model through automa…",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Kaname Yokoyama, Norimichi Ukita",
-     "org": "ToyotaTechnologicalInstitute",
-     "url": "https://huggingface.co/papers/2612.06960",
-     "arxiv": "https://arxiv.org/abs/2612.06960"
-    },
-    {
-     "id": "2612.07087",
-     "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
-     "summary": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than e…",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Jiangyong Huang, Yubin Hu, Mengya Liu, Song-Chun Zhu 等 7 人",
-     "org": "Robbyant-Research",
-     "url": "https://huggingface.co/papers/2612.07087",
-     "arxiv": "https://arxiv.org/abs/2612.07087"
-    },
-    {
-     "id": "2612.07837",
-     "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-     "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-…",
-     "upvotes": 0,
-     "comments": 1,
-     "authors": "Alyx Liao, Vaclav Volhejn, Amelie Royer",
-     "org": "kyutai",
-     "url": "https://huggingface.co/papers/2612.07837",
-     "arxiv": "https://arxiv.org/abs/2612.07837"
+     "id": "2612.10398",
+     "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+     "summary": "Recovering coherent 3D surfaces from multi-view images is a fundamental task in computer vision. Existing visual geometry transformers produce redundant and potentially inconsistent per-view pointmaps, while methods base…",
+     "upvotes": 6,
+     "comments": 2,
+     "authors": "Zipeng Wang, Zehao Wu, Dan Xu",
+     "org": "hongkongust",
+     "url": "https://huggingface.co/papers/2612.10398",
+     "arxiv": "https://arxiv.org/abs/2612.10398"
     }
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "stale": true
   },
   "arxiv": {
@@ -190,111 +190,127 @@
    "url": "https://arxiv.org/list/cs.AI/recent",
    "papers": [
     {
-     "id": "2612.07980",
-     "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+     "id": "2612.11716",
+     "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
      "authors": "",
-     "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loo…",
-     "url": "https://arxiv.org/abs/2612.07980v1",
-     "date": "2026-12-04"
+     "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods …",
+     "url": "https://arxiv.org/abs/2612.11716v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07943",
-     "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+     "id": "2612.11717",
+     "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
      "authors": "",
-     "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely…",
-     "url": "https://arxiv.org/abs/2612.07943v1",
-     "date": "2026-12-04"
+     "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predi…",
+     "url": "https://arxiv.org/abs/2612.11717v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07926",
-     "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+     "id": "2612.11711",
+     "title": "Action Decision Models for Computer Use",
      "authors": "",
-     "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter li…",
-     "url": "https://arxiv.org/abs/2612.07926v1",
-     "date": "2026-12-04"
+     "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privile…",
+     "url": "https://arxiv.org/abs/2612.11711v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07921",
-     "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+     "id": "2612.11710",
+     "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
      "authors": "",
-     "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbaliza…",
-     "url": "https://arxiv.org/abs/2612.07921v1",
-     "date": "2026-12-04"
+     "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study…",
+     "url": "https://arxiv.org/abs/2612.11710v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07908",
-     "title": "AI Agents Can Self-Govern",
+     "id": "2612.11704",
+     "title": "Data-Aware Inductive Miner (Extended Version)",
      "authors": "",
-     "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to…",
-     "url": "https://arxiv.org/abs/2612.07908v1",
-     "date": "2026-12-04"
+     "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, w…",
+     "url": "https://arxiv.org/abs/2612.11704v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07896",
-     "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+     "id": "2612.11691",
+     "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
      "authors": "",
-     "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 u…",
-     "url": "https://arxiv.org/abs/2612.07896v1",
-     "date": "2026-12-04"
+     "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers…",
+     "url": "https://arxiv.org/abs/2612.11691v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07894",
-     "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+     "id": "2612.11688",
+     "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
      "authors": "",
-     "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing …",
-     "url": "https://arxiv.org/abs/2612.07894v1",
-     "date": "2026-12-04"
+     "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model canno…",
+     "url": "https://arxiv.org/abs/2612.11688v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07885",
-     "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+     "id": "2612.11687",
+     "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
      "authors": "",
-     "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agent…",
-     "url": "https://arxiv.org/abs/2612.07885v1",
-     "date": "2026-12-04"
+     "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every yea…",
+     "url": "https://arxiv.org/abs/2612.11687v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07874",
-     "title": "General-purpose language models predict variant effects across molecular systems",
+     "id": "2612.11677",
+     "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
      "authors": "",
-     "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedbac…",
-     "url": "https://arxiv.org/abs/2612.07874v1",
-     "date": "2026-12-04"
+     "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the…",
+     "url": "https://arxiv.org/abs/2612.11677v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07869",
-     "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+     "id": "2612.11675",
+     "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
      "authors": "",
-     "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regi…",
-     "url": "https://arxiv.org/abs/2612.07869v1",
-     "date": "2026-12-04"
+     "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representatio…",
+     "url": "https://arxiv.org/abs/2612.11675v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07857",
-     "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+     "id": "2612.11667",
+     "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
      "authors": "",
-     "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as…",
-     "url": "https://arxiv.org/abs/2612.07857v1",
-     "date": "2026-12-04"
+     "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structu…",
+     "url": "https://arxiv.org/abs/2612.11667v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07853",
-     "title": "Unifying Reasoning and Planning through Energy Minimization",
+     "id": "2612.11662",
+     "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
      "authors": "",
-     "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with ad…",
-     "url": "https://arxiv.org/abs/2612.07853v1",
-     "date": "2026-12-04"
+     "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-d…",
+     "url": "https://arxiv.org/abs/2612.11662v1",
+     "date": "2026-12-07"
     },
     {
-     "id": "2612.07827",
-     "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+     "id": "2612.11660",
+     "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
      "authors": "",
-     "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understandi…",
-     "url": "https://arxiv.org/abs/2612.07827v1",
-     "date": "2026-12-04"
+     "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction desi…",
+     "url": "https://arxiv.org/abs/2612.11660v1",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "2612.11651",
+     "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+     "authors": "",
+     "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary…",
+     "url": "https://arxiv.org/abs/2612.11651v1",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "2612.11646",
+     "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+     "authors": "",
+     "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summari…",
+     "url": "https://arxiv.org/abs/2612.11646v1",
+     "date": "2026-12-07"
     }
    ],
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "total": 15
   },
   "artificial_analysis": {
@@ -423,7 +439,7 @@
      "open": false
     },
     {
-     "name": "MiniMax-M4",
+     "name": "MiniMax-M4 (Max)",
      "family": "MiniMax-M4",
      "creator": "MiniMax",
      "intelligence": 46.7,
@@ -557,7 +573,7 @@
      "open": false
     },
     {
-     "name": "MiniMax-M4",
+     "name": "MiniMax-M4 (Max)",
      "family": "MiniMax-M4",
      "creator": "MiniMax",
      "intelligence": 46.7,
@@ -682,11 +698,11 @@
      "family": "Ling 3.2 Flash",
      "creator": "InclusionAI",
      "intelligence": 32.7,
-     "price_in": null,
-     "price_out": null,
+     "price_in": 0.075,
+     "price_out": 0.22,
      "tps": null,
      "context": 1048576,
-     "open": false
+     "open": true
     },
     {
      "name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -730,17 +746,6 @@
      "price_out": 0.87,
      "tps": null,
      "context": 1000000,
-     "open": true
-    },
-    {
-     "name": "Ling 3.1 Flash 1019",
-     "family": "Ling 3.1 Flash 1019",
-     "creator": "InclusionAI",
-     "intelligence": 29.7,
-     "price_in": 0.3,
-     "price_out": 0.9,
-     "tps": null,
-     "context": 1048576,
      "open": true
     },
     {
@@ -1261,7 +1266,7 @@
      "open": true
     }
    ],
-   "total_models": 75
+   "total_models": 74
   },
   "alphaxiv": {
    "name": "alphaXiv",
