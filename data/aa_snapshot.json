@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "models": {
   "Claude Fable 5.2": 64.8,
-  "GPT-6.2 Astra": 62.2,
+  "GPT-6.3 Astra": 64.0,
   "Gemini 4 Neon": 61.5,
   "Gemini 4 Carbon": 60.1,
   "Claude Opus 5.5": 59.1,
@@ -25,6 +25,7 @@
   "Tencent Hy4": 34.6,
   "Ling 3.2 Flash": 32.7,
   "DeepSeek V4.1 Flash 1017": 32.4,
+  "Beam 2.0": 31.4,
   "ERNIE 5.5 Flash Preview": 31.3,
   "Inkling 2 Small": 30.7,
   "MiMo-V2.6-Pro": 29.9,
