@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.3 Astra": 64.0,
@@ -28,6 +28,7 @@
   "Beam 2.0": 31.4,
   "ERNIE 5.5 Flash Preview": 31.3,
   "Inkling 2 Small": 30.7,
+  "Nex N3-Flash-Preview": 30.3,
   "MiMo-V2.6-Pro": 29.9,
   "MiniMax-M3.1-Flash": 29.1,
   "Qwen3.8-Flash-Next": 28.5,

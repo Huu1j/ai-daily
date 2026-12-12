@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "stats": "3 条要闻 · 26 篇论文 · 12 个模型",
+ "date": "2026-12-13",
+ "stats": "7 条要闻 · 26 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,6 +45,33 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
+  "the_batch": {
+   "name": "The Batch",
+   "url": "https://www.deeplearning.ai/the-batch",
+   "issue": 383,
+   "issue_url": "https://www.deeplearning.ai/the-batch/issue-383",
+   "headline": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+   "blurb": "",
+   "date": "2026-12-11",
+   "articles": [
+    {
+     "title": "Ergo Turbocharges U.S. Open Models",
+     "url": "https://www.deeplearning.ai/the-batch/ergo-turbocharges-us-open-models"
+    },
+    {
+     "title": "Securing Global Data, Post-AI",
+     "url": "https://www.deeplearning.ai/the-batch/securing-global-data-post-ai"
+    },
+    {
+     "title": "Muse Charm Gives Agents a Face",
+     "url": "https://www.deeplearning.ai/the-batch/muse-charm-gives-agents-a-face"
+    },
+    {
+     "title": "An Agent’s Memories Are Its Choices",
+     "url": "https://www.deeplearning.ai/the-batch/an-agent%E2%80%99s-memories-are-its-choices"
+    }
+   ]
+  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
@@ -53,8 +80,8 @@
      "id": "2612.17181",
      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and d…",
-     "upvotes": 116,
-     "comments": 1,
+     "upvotes": 128,
+     "comments": 2,
      "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu 等 29 人",
      "org": "Halley-Lab",
      "url": "https://huggingface.co/papers/2612.17181",
@@ -64,8 +91,8 @@
      "id": "2612.17246",
      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
      "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly withou…",
-     "upvotes": 83,
-     "comments": 1,
+     "upvotes": 86,
+     "comments": 2,
      "authors": "Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui 等 14 人",
      "org": "NationalUniversityofSingapore",
      "url": "https://huggingface.co/papers/2612.17246",
@@ -75,8 +102,8 @@
      "id": "2612.17172",
      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representa…",
-     "upvotes": 49,
-     "comments": 2,
+     "upvotes": 52,
+     "comments": 3,
      "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang 等 20 人",
      "org": "DAGroup-PKU",
      "url": "https://huggingface.co/papers/2612.17172",
@@ -86,41 +113,41 @@
      "id": "2612.16918",
      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
      "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning lat…",
-     "upvotes": 35,
-     "comments": 1,
+     "upvotes": 36,
+     "comments": 2,
      "authors": "Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao 等 10 人",
      "org": "",
      "url": "https://huggingface.co/papers/2612.16918",
      "arxiv": "https://arxiv.org/abs/2612.16918"
     },
     {
-     "id": "2612.16321",
-     "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-     "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa…",
-     "upvotes": 31,
-     "comments": 2,
-     "authors": "Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang 等 24 人",
-     "org": "jingdong1",
-     "url": "https://huggingface.co/papers/2612.16321",
-     "arxiv": "https://arxiv.org/abs/2612.16321"
-    },
-    {
      "id": "2612.17346",
      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text,…",
-     "upvotes": 30,
-     "comments": 1,
+     "upvotes": 36,
+     "comments": 2,
      "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong 等 10 人",
      "org": "USC-PSI-Lab",
      "url": "https://huggingface.co/papers/2612.17346",
      "arxiv": "https://arxiv.org/abs/2612.17346"
     },
     {
+     "id": "2612.16321",
+     "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+     "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa…",
+     "upvotes": 32,
+     "comments": 3,
+     "authors": "Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang 等 24 人",
+     "org": "jingdong1",
+     "url": "https://huggingface.co/papers/2612.16321",
+     "arxiv": "https://arxiv.org/abs/2612.16321"
+    },
+    {
      "id": "2612.16984",
      "title": "Can Coding Agents Build Search Engines?",
      "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating codin…",
-     "upvotes": 29,
-     "comments": 3,
+     "upvotes": 31,
+     "comments": 5,
      "authors": "Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff 等 13 人",
      "org": "BAAI",
      "url": "https://huggingface.co/papers/2612.16984",
@@ -130,8 +157,8 @@
      "id": "2612.16851",
      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
      "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance ge…",
-     "upvotes": 28,
-     "comments": 1,
+     "upvotes": 29,
+     "comments": 2,
      "authors": "Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin 等 9 人",
      "org": "kaist-ai",
      "url": "https://huggingface.co/papers/2612.16851",
@@ -141,45 +168,45 @@
      "id": "2612.17335",
      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
      "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict p…",
-     "upvotes": 26,
-     "comments": 2,
+     "upvotes": 27,
+     "comments": 3,
      "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han 等 11 人",
      "org": "Sony",
      "url": "https://huggingface.co/papers/2612.17335",
      "arxiv": "https://arxiv.org/abs/2612.17335"
     },
     {
-     "id": "2612.16694",
-     "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-     "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs th…",
-     "upvotes": 23,
-     "comments": 1,
-     "authors": "Daneul Kim, Masato Ishii, Akio Hayakawa, Takashi Shibuya 等 6 人",
-     "org": "Sony",
-     "url": "https://huggingface.co/papers/2612.16694",
-     "arxiv": "https://arxiv.org/abs/2612.16694"
-    },
-    {
      "id": "2612.17336",
      "title": "Agentic Video Motion Editing with Point Tracks",
      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while ke…",
-     "upvotes": 23,
-     "comments": 1,
+     "upvotes": 24,
+     "comments": 2,
      "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu 等 8 人",
      "org": "NYCU",
      "url": "https://huggingface.co/papers/2612.17336",
      "arxiv": "https://arxiv.org/abs/2612.17336"
     },
     {
-     "id": "2612.17132",
-     "title": "Real-Time VLAs with World Model Foresight",
-     "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is sti…",
-     "upvotes": 19,
-     "comments": 1,
-     "authors": "Kangye Ji, Lei Bai, Huanan Liu, Ye Li 等 10 人",
-     "org": "tsinghua-uni",
-     "url": "https://huggingface.co/papers/2612.17132",
-     "arxiv": "https://arxiv.org/abs/2612.17132"
+     "id": "2612.16694",
+     "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+     "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs th…",
+     "upvotes": 23,
+     "comments": 2,
+     "authors": "Daneul Kim, Masato Ishii, Akio Hayakawa, Takashi Shibuya 等 6 人",
+     "org": "Sony",
+     "url": "https://huggingface.co/papers/2612.16694",
+     "arxiv": "https://arxiv.org/abs/2612.16694"
+    },
+    {
+     "id": "2612.16310",
+     "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+     "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diff…",
+     "upvotes": 21,
+     "comments": 3,
+     "authors": "Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang",
+     "org": "NationalUniversityofSingapore",
+     "url": "https://huggingface.co/papers/2612.16310",
+     "arxiv": "https://arxiv.org/abs/2612.16310"
     }
    ],
    "date": "2026-12-10",
@@ -741,6 +768,17 @@
      "open": true
     },
     {
+     "name": "Nex N3-Flash-Preview (max)",
+     "family": "Nex N3-Flash-Preview",
+     "creator": "MOSS AI",
+     "intelligence": 30.3,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1048576,
+     "open": false
+    },
+    {
      "name": "MiMo-V2.6-Pro",
      "family": "MiMo-V2.6-Pro",
      "creator": "Xiaomi",
@@ -1291,7 +1329,7 @@
      "open": true
     }
    ],
-   "total_models": 77
+   "total_models": 78
   },
   "alphaxiv": {
    "name": "alphaXiv",
