@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "stats": "3 条要闻 · 26 篇论文 · 12 个模型",
+ "stats": "7 条要闻 · 27 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,144 +45,171 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
+  "the_batch": {
+   "name": "The Batch",
+   "url": "https://www.deeplearning.ai/the-batch",
+   "issue": 383,
+   "issue_url": "https://www.deeplearning.ai/the-batch/issue-383",
+   "headline": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+   "blurb": "",
+   "date": "2026-12-11",
+   "articles": [
+    {
+     "title": "Ergo Turbocharges U.S. Open Models",
+     "url": "https://www.deeplearning.ai/the-batch/ergo-turbocharges-us-open-models"
+    },
+    {
+     "title": "Securing Global Data, Post-AI",
+     "url": "https://www.deeplearning.ai/the-batch/securing-global-data-post-ai"
+    },
+    {
+     "title": "Muse Charm Gives Agents a Face",
+     "url": "https://www.deeplearning.ai/the-batch/muse-charm-gives-agents-a-face"
+    },
+    {
+     "title": "An Agent’s Memories Are Its Choices",
+     "url": "https://www.deeplearning.ai/the-batch/an-agent%E2%80%99s-memories-are-its-choices"
+    }
+   ]
+  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.21487",
-     "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-     "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory …",
-     "upvotes": 44,
-     "comments": 3,
-     "authors": "Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye 等 15 人",
-     "org": "meta",
-     "url": "https://huggingface.co/papers/2612.21487",
-     "arxiv": "https://arxiv.org/abs/2612.21487"
-    },
-    {
-     "id": "2612.21728",
-     "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-     "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the…",
-     "upvotes": 43,
+     "id": "2612.11004",
+     "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+     "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to …",
+     "upvotes": 36,
      "comments": 1,
-     "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang 等 12 人",
-     "org": "Tsinghua",
-     "url": "https://huggingface.co/papers/2612.21728",
-     "arxiv": "https://arxiv.org/abs/2612.21728"
+     "authors": "Yijing Chen, Shaojie Zhang, Kaipeng Huang, Wenhui Tan 等 10 人",
+     "org": "xiaomi-research",
+     "url": "https://huggingface.co/papers/2612.11004",
+     "arxiv": "https://arxiv.org/abs/2612.11004"
     },
     {
-     "id": "2612.22942",
-     "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-     "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anch…",
+     "id": "2612.24800",
+     "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+     "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or …",
      "upvotes": 30,
-     "comments": 1,
-     "authors": "Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh",
-     "org": "kaist-ai",
-     "url": "https://huggingface.co/papers/2612.22942",
-     "arxiv": "https://arxiv.org/abs/2612.22942"
+     "comments": 2,
+     "authors": "Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong 等 13 人",
+     "org": "internlm",
+     "url": "https://huggingface.co/papers/2612.24800",
+     "arxiv": "https://arxiv.org/abs/2612.24800"
     },
     {
-     "id": "2612.22396",
-     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-     "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A…",
-     "upvotes": 27,
-     "comments": 1,
-     "authors": "Hao Ai, Qi Cai, Jingwen Chen, Yang Chen 等 23 人",
-     "org": "HiDream-ai",
-     "url": "https://huggingface.co/papers/2612.22396",
-     "arxiv": "https://arxiv.org/abs/2612.22396"
-    },
-    {
-     "id": "2612.21970",
-     "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-     "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a l…",
+     "id": "2612.23625",
+     "title": "Finding scientific opportunities for artificial intelligence",
+     "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to iden…",
      "upvotes": 18,
      "comments": 1,
-     "authors": "Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu 等 13 人",
+     "authors": "Zhongxiang Sun, Jiahao Zhao, Haolang Lu, Jiayuan Ding 等 9 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.21970",
-     "arxiv": "https://arxiv.org/abs/2612.21970"
+     "url": "https://huggingface.co/papers/2612.23625",
+     "arxiv": "https://arxiv.org/abs/2612.23625"
     },
     {
-     "id": "2612.21946",
-     "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-     "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explici…",
-     "upvotes": 9,
+     "id": "2612.24999",
+     "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+     "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied…",
+     "upvotes": 12,
      "comments": 1,
-     "authors": "Yifei Li, Zhehao Yin, Jie Yan, Zhensu Sun",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.21946",
-     "arxiv": "https://arxiv.org/abs/2612.21946"
+     "authors": "Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang 等 27 人",
+     "org": "InternRobotics",
+     "url": "https://huggingface.co/papers/2612.24999",
+     "arxiv": "https://arxiv.org/abs/2612.24999"
     },
     {
-     "id": "2612.22658",
-     "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
-     "summary": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from pixel generation to…",
+     "id": "2612.24502",
+     "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+     "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, …",
+     "upvotes": 10,
+     "comments": 1,
+     "authors": "Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen 等 7 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.24502",
+     "arxiv": "https://arxiv.org/abs/2612.24502"
+    },
+    {
+     "id": "2612.24835",
+     "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+     "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action lang…",
+     "upvotes": 10,
+     "comments": 1,
+     "authors": "Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang 等 6 人",
+     "org": "Dex-GEM",
+     "url": "https://huggingface.co/papers/2612.24835",
+     "arxiv": "https://arxiv.org/abs/2612.24835"
+    },
+    {
+     "id": "2612.24271",
+     "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+     "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making contro…",
      "upvotes": 7,
      "comments": 1,
-     "authors": "Shouwang Huang, Zihui Zhang, Jinxi Li, Hao Li 等 8 人",
-     "org": "PolyUHK",
-     "url": "https://huggingface.co/papers/2612.22658",
-     "arxiv": "https://arxiv.org/abs/2612.22658"
+     "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng 等 13 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.24271",
+     "arxiv": "https://arxiv.org/abs/2612.24271"
     },
     {
-     "id": "2612.22806",
-     "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-     "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts …",
+     "id": "2612.24625",
+     "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+     "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict a…",
+     "upvotes": 6,
+     "comments": 1,
+     "authors": "Enhao Huang, Kaichun Hu, Yiming Li, Mengze Hong 等 8 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.24625",
+     "arxiv": "https://arxiv.org/abs/2612.24625"
+    },
+    {
+     "id": "2612.24780",
+     "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+     "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil…",
+     "upvotes": 6,
+     "comments": 1,
+     "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen 等 11 人",
+     "org": "baidu",
+     "url": "https://huggingface.co/papers/2612.24780",
+     "arxiv": "https://arxiv.org/abs/2612.24780"
+    },
+    {
+     "id": "2612.24280",
+     "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+     "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology k…",
+     "upvotes": 5,
+     "comments": 1,
+     "authors": "Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong 等 7 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.24280",
+     "arxiv": "https://arxiv.org/abs/2612.24280"
+    },
+    {
+     "id": "2612.24932",
+     "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+     "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without re…",
+     "upvotes": 4,
+     "comments": 1,
+     "authors": "Hao Wu",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.24932",
+     "arxiv": "https://arxiv.org/abs/2612.24932"
+    },
+    {
+     "id": "2612.24195",
+     "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+     "summary": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction wi…",
      "upvotes": 3,
      "comments": 1,
-     "authors": "Juan Diego Toscano, Qile Jiang, George Em Karniadakis",
-     "org": "brownu",
-     "url": "https://huggingface.co/papers/2612.22806",
-     "arxiv": "https://arxiv.org/abs/2612.22806"
-    },
-    {
-     "id": "2612.21727",
-     "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
-     "summary": "Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with sparse frame sampling. While effective for general scene comprehension, this single-stream paradigm fu…",
-     "upvotes": 2,
-     "comments": 1,
-     "authors": "Yixuan Li, Guangzhi Sun, Zhonghao Zhai, Chao Zhang",
-     "org": "tsinghua-ee",
-     "url": "https://huggingface.co/papers/2612.21727",
-     "arxiv": "https://arxiv.org/abs/2612.21727"
-    },
-    {
-     "id": "2612.22746",
-     "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
-     "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world…",
-     "upvotes": 2,
-     "comments": 1,
-     "authors": "Dongxu Wei, Minqing Huang, Tingguang Zhou, Hangning Zhou 等 7 人",
-     "org": "AFARI-Research",
-     "url": "https://huggingface.co/papers/2612.22746",
-     "arxiv": "https://arxiv.org/abs/2612.22746"
-    },
-    {
-     "id": "2612.22772",
-     "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
-     "summary": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained track…",
-     "upvotes": 2,
-     "comments": 1,
-     "authors": "Zichong Meng, Zeyu Han, Huaizu Jiang",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.22772",
-     "arxiv": "https://arxiv.org/abs/2612.22772"
-    },
-    {
-     "id": "2612.21959",
-     "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
-     "summary": "When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit an earthquake test that fits and scores the same simulated catalogs and drops observed events outsi…",
-     "upvotes": 1,
-     "comments": 2,
-     "authors": "Xiaofeng Shi, Qian Kou, Hua Zhou",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.21959",
-     "arxiv": "https://arxiv.org/abs/2612.21959"
+     "authors": "Dara Varam, Taraneh Aminosharieh Najafi, David Atienza",
+     "org": "epfl-ch",
+     "url": "https://huggingface.co/papers/2612.24195",
+     "arxiv": "https://arxiv.org/abs/2612.24195"
     }
    ],
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "stale": true
   },
   "arxiv": {
@@ -190,119 +217,127 @@
    "url": "https://arxiv.org/list/cs.AI/recent",
    "papers": [
     {
-     "id": "2612.22959",
-     "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+     "id": "2612.25148",
+     "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
      "authors": "",
-     "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. S…",
-     "url": "https://arxiv.org/abs/2612.22959v1",
-     "date": "2026-12-14"
+     "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since …",
+     "url": "https://arxiv.org/abs/2612.25148v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22952",
-     "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+     "id": "2612.25144",
+     "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
      "authors": "",
-     "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We …",
-     "url": "https://arxiv.org/abs/2612.22952v1",
-     "date": "2026-12-14"
+     "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which…",
+     "url": "https://arxiv.org/abs/2612.25144v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22951",
-     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+     "id": "2612.25135",
+     "title": "The Case for Machine Cognition",
      "authors": "",
-     "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video model…",
-     "url": "https://arxiv.org/abs/2612.22951v1",
-     "date": "2026-12-14"
+     "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psych…",
+     "url": "https://arxiv.org/abs/2612.25135v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22939",
-     "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+     "id": "2612.25128",
+     "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
      "authors": "",
-     "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacogni…",
-     "url": "https://arxiv.org/abs/2612.22939v1",
-     "date": "2026-12-14"
+     "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: …",
+     "url": "https://arxiv.org/abs/2612.25128v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22935",
-     "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+     "id": "2612.25122",
+     "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
      "authors": "",
-     "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with reques…",
-     "url": "https://arxiv.org/abs/2612.22935v1",
-     "date": "2026-12-14"
+     "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeate…",
+     "url": "https://arxiv.org/abs/2612.25122v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22933",
-     "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+     "id": "2612.25108",
+     "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
      "authors": "",
-     "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transf…",
-     "url": "https://arxiv.org/abs/2612.22933v1",
-     "date": "2026-12-14"
+     "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issu…",
+     "url": "https://arxiv.org/abs/2612.25108v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22921",
-     "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+     "id": "2612.25099",
+     "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
      "authors": "",
-     "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, wheth…",
-     "url": "https://arxiv.org/abs/2612.22921v1",
-     "date": "2026-12-14"
+     "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorl…",
+     "url": "https://arxiv.org/abs/2612.25099v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22914",
-     "title": "Automated discovery of quantum-enhanced telescopes",
+     "id": "2612.25088",
+     "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
      "authors": "",
-     "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interf…",
-     "url": "https://arxiv.org/abs/2612.22914v1",
-     "date": "2026-12-14"
+     "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ …",
+     "url": "https://arxiv.org/abs/2612.25088v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22913",
-     "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+     "id": "2612.25084",
+     "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
      "authors": "",
-     "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating loc…",
-     "url": "https://arxiv.org/abs/2612.22913v1",
-     "date": "2026-12-14"
+     "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed …",
+     "url": "https://arxiv.org/abs/2612.25084v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22897",
-     "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+     "id": "2612.25075",
+     "title": "Theta: A Foundation Model of Neural Networks",
      "authors": "",
-     "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how…",
-     "url": "https://arxiv.org/abs/2612.22897v1",
-     "date": "2026-12-14"
+     "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200…",
+     "url": "https://arxiv.org/abs/2612.25075v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22864",
-     "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+     "id": "2612.25069",
+     "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
      "authors": "",
-     "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intenti…",
-     "url": "https://arxiv.org/abs/2612.22864v1",
-     "date": "2026-12-14"
+     "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determine…",
+     "url": "https://arxiv.org/abs/2612.25069v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22831",
-     "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+     "id": "2612.25066",
+     "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
      "authors": "",
-     "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams …",
-     "url": "https://arxiv.org/abs/2612.22831v1",
-     "date": "2026-12-14"
+     "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge b…",
+     "url": "https://arxiv.org/abs/2612.25066v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22815",
-     "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+     "id": "2612.25063",
+     "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
      "authors": "",
-     "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, i…",
-     "url": "https://arxiv.org/abs/2612.22815v1",
-     "date": "2026-12-14"
+     "summary": "In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monito…",
+     "url": "https://arxiv.org/abs/2612.25063v1",
+     "date": "2026-12-15"
     },
     {
-     "id": "2612.22803",
-     "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+     "id": "2612.25052",
+     "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
      "authors": "",
-     "summary": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with…",
-     "url": "https://arxiv.org/abs/2612.22803v1",
-     "date": "2026-12-14"
+     "summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-r…",
+     "url": "https://arxiv.org/abs/2612.25052v1",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "2612.25039",
+     "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+     "authors": "",
+     "summary": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition o…",
+     "url": "https://arxiv.org/abs/2612.25039v1",
+     "date": "2026-12-15"
     }
    ],
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "total": 15
   },
   "artificial_analysis": {
