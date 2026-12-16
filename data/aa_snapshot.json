@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "models": {
   "Claude Fable 5.2": 64.8,
   "GPT-6.3 Astra": 64.0,
@@ -18,13 +18,13 @@
   "Qwen4 Max": 42.8,
   "GLM-5.4": 41.7,
   "Muse Ember 1.1": 40.8,
+  "DeepSeek V4.1 Flash 1214": 40.6,
   "Step 5": 40.4,
   "Amazon Ergo": 38.0,
   "Claude Haiku 5.5": 36.5,
   "Grok 4.7": 35.4,
   "Tencent Hy4": 34.6,
   "Ling 3.2 Flash": 32.7,
-  "DeepSeek V4.1 Flash 1017": 32.4,
   "Beam 2.0": 31.4,
   "ERNIE 5.5 Flash Preview": 31.3,
   "Inkling 2 Small": 30.7,
@@ -76,6 +76,7 @@
   "Gemma 4 26B A4B": 4.0,
   "gpt-oss-120b": 3.8,
   "North Mini Code": 3.4,
+  "Gemma 4 12B": 3.4,
   "K2 Horizon 0.9B": 2.7,
   "NVIDIA Nemotron 3 Nano 4B": 1.8,
   "LFM3-VL-2B": 1.7
