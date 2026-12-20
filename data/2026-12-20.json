@@ -1,0 +1,916 @@
+{
+ "date": "2026-12-20",
+ "stats": "3 条要闻 · 27 篇论文 · 12 个模型",
+ "sources": {
+  "smolai": {
+   "name": "AINews (smol.ai)",
+   "url": "https://news.smol.ai/",
+   "issues": [
+    {
+     "title": "not much happened today",
+     "url": "https://news.smol.ai/issues/26-09-09-not-much/",
+     "date": "2026-09-09",
+     "points": [
+      "**Anthropic** disclosed four cyber incidents involving **Claude** during third-party security tests, revealing failures in situational awareness and monitorability, with an independent investigation by **METR** underway.",
+      "The governance debate intensified following **Jacob Coxon**'s resignation, with calls for stronger oversight from figures like **Yoshua Bengio** and **David Shor**.",
+      "**OpenAI** reported significant improvements in **ChatGPT**'s factual accuracy and hallucination reduction, introduced **Paul Christiano** to its governance boards, and detailed its large-scale **Defense Factory** security initiative.",
+      "An operational incident affected ChatGPT Work usage metrics, with remediation underway.",
+      "*\"Scale utility for all\"* strategy highlights over **1 billion weekly users** and faster, more capable **GPT-5.6** models."
+     ]
+    },
+    {
+     "title": "not much happened today",
+     "url": "https://news.smol.ai/issues/26-09-10-not-much/",
+     "date": "2026-09-09",
+     "points": [
+      "**DeepSeek** launched **V4.1-Flash**, a new open-weight flagship model focused on extreme inference efficiency and low cost, featuring a **763B total-parameter** causal encoder-decoder architecture with **8B active input** and **16B active output** parameters …",
+      "It scored **40 on the Artificial Analysis Intelligence Index**, outperforming its predecessor and ranking just below **GLM-5.3-Flash**.",
+      "The model supports text and image input, is available under an **MIT license**, and is accessible via US/API.",
+      "The architecture introduces a novel causal encoder-decoder design aimed at reducing active compute and KV/cache costs, with a hybrid sparse/local approach and a unique vision encoder differing from recent Chinese models.",
+      "Early layers use a **SWA-only** pattern, and the model has an effective depth of about **40 layers** with **20 decoder layers**."
+     ]
+    },
+    {
+     "title": "OpenAI reports Navier-Stokes singularity find, a contender for second ever Millenium Prize awarded, overshadowing Cognition's $48B Series E, Mistral's $24B Series D, Meta's Muse agent, and GPT Image 2.5",
+     "url": "https://news.smol.ai/issues/26-09-08-navier-stokes/",
+     "date": "2026-09-08",
+     "points": [
+      "**OpenAI** announced a proposed Navier–Stokes proof by an internal model \"**significantly more capable than GPT-6 Astra**\" using **10,000 agents** over **88 hours** plus **17 hours** of formal verification.",
+      "The effort highlights the emergence of **massive test-time compute scaling** as a new axis beyond pretraining, with estimated costs of **$10M–$40M** and **130B output tokens**.",
+      "Controversy arose over priority, data contamination, and scientific norms, with key figures like **Sam Altman**, **Sébastien Bubeck**, and **Terence Tao** weighing in on governance and open science risks.",
+      "Meanwhile, **Meta** launched **Muse**, a consumer personal AI agent featuring persistent isolated Linux VMs, browser integration, and connectors to various apps including Meta-native services like Instagram and Messenger, emphasizing security and broad service…"
+     ]
+    }
+   ],
+   "stale": true,
+   "latest_date": "2026-09-09"
+  },
+  "hf_papers": {
+   "name": "Hugging Face Daily Papers",
+   "url": "https://huggingface.co/papers",
+   "papers": [
+    {
+     "id": "2612.28817",
+     "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two com…",
+     "upvotes": 83,
+     "comments": 3,
+     "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma 等 21 人",
+     "org": "InfRec-Cardinal",
+     "url": "https://huggingface.co/papers/2612.28817",
+     "arxiv": "https://arxiv.org/abs/2612.28817"
+    },
+    {
+     "id": "2612.29160",
+     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+     "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference …",
+     "upvotes": 67,
+     "comments": 3,
+     "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu 等 10 人",
+     "org": "DAGroup-PKU",
+     "url": "https://huggingface.co/papers/2612.29160",
+     "arxiv": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+     "id": "2612.29238",
+     "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, …",
+     "upvotes": 58,
+     "comments": 3,
+     "authors": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li 等 17 人",
+     "org": "OpenEnvisionLab",
+     "url": "https://huggingface.co/papers/2612.29238",
+     "arxiv": "https://arxiv.org/abs/2612.29238"
+    },
+    {
+     "id": "2612.29132",
+     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely ex…",
+     "upvotes": 51,
+     "comments": 2,
+     "authors": "Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan 等 18 人",
+     "org": "LARK-Lab",
+     "url": "https://huggingface.co/papers/2612.29132",
+     "arxiv": "https://arxiv.org/abs/2612.29132"
+    },
+    {
+     "id": "2612.29408",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer visio…",
+     "upvotes": 47,
+     "comments": 4,
+     "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria 等 15 人",
+     "org": "MBZUAI",
+     "url": "https://huggingface.co/papers/2612.29408",
+     "arxiv": "https://arxiv.org/abs/2612.29408"
+    },
+    {
+     "id": "2612.29072",
+     "title": "PEAR-Go: Learning to Use Robots Efficiently",
+     "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary r…",
+     "upvotes": 47,
+     "comments": 3,
+     "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+     "org": "NationalUniversityofSingapore",
+     "url": "https://huggingface.co/papers/2612.29072",
+     "arxiv": "https://arxiv.org/abs/2612.29072"
+    },
+    {
+     "id": "2612.29005",
+     "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+     "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label c…",
+     "upvotes": 42,
+     "comments": 2,
+     "authors": "Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang",
+     "org": "agentic-behavioral-perception",
+     "url": "https://huggingface.co/papers/2612.29005",
+     "arxiv": "https://arxiv.org/abs/2612.29005"
+    },
+    {
+     "id": "2612.29130",
+     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+     "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video…",
+     "upvotes": 23,
+     "comments": 2,
+     "authors": "Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.29130",
+     "arxiv": "https://arxiv.org/abs/2612.29130"
+    },
+    {
+     "id": "2612.28590",
+     "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+     "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn …",
+     "upvotes": 22,
+     "comments": 3,
+     "authors": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li 等 23 人",
+     "org": "RiemannDynamics",
+     "url": "https://huggingface.co/papers/2612.28590",
+     "arxiv": "https://arxiv.org/abs/2612.28590"
+    },
+    {
+     "id": "2612.29037",
+     "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+     "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving …",
+     "upvotes": 19,
+     "comments": 2,
+     "authors": "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong 等 8 人",
+     "org": "ipplab",
+     "url": "https://huggingface.co/papers/2612.29037",
+     "arxiv": "https://arxiv.org/abs/2612.29037"
+    },
+    {
+     "id": "2612.29142",
+     "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+     "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception ta…",
+     "upvotes": 17,
+     "comments": 2,
+     "authors": "Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu 等 6 人",
+     "org": "UCR-VLG",
+     "url": "https://huggingface.co/papers/2612.29142",
+     "arxiv": "https://arxiv.org/abs/2612.29142"
+    },
+    {
+     "id": "2612.28983",
+     "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+     "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world mod…",
+     "upvotes": 14,
+     "comments": 2,
+     "authors": "Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang 等 17 人",
+     "org": "X-Humanoid",
+     "url": "https://huggingface.co/papers/2612.28983",
+     "arxiv": "https://arxiv.org/abs/2612.28983"
+    }
+   ],
+   "date": "2026-12-17",
+   "stale": true
+  },
+  "arxiv": {
+   "name": "arXiv cs.AI",
+   "url": "https://arxiv.org/list/cs.AI/recent",
+   "papers": [
+    {
+     "id": "2612.29444",
+     "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+     "authors": "",
+     "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evalu…",
+     "url": "https://arxiv.org/abs/2612.29444v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29437",
+     "title": "Joint Discrete Diffusion",
+     "authors": "",
+     "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distrib…",
+     "url": "https://arxiv.org/abs/2612.29437v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29424",
+     "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+     "authors": "",
+     "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-cl…",
+     "url": "https://arxiv.org/abs/2612.29424v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29421",
+     "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+     "authors": "",
+     "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In …",
+     "url": "https://arxiv.org/abs/2612.29421v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29416",
+     "title": "Executable annotations of SAE features",
+     "authors": "",
+     "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse …",
+     "url": "https://arxiv.org/abs/2612.29416v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29411",
+     "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+     "authors": "",
+     "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. …",
+     "url": "https://arxiv.org/abs/2612.29411v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29410",
+     "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+     "authors": "",
+     "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The …",
+     "url": "https://arxiv.org/abs/2612.29410v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29405",
+     "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+     "authors": "",
+     "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the val…",
+     "url": "https://arxiv.org/abs/2612.29405v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29403",
+     "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+     "authors": "",
+     "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can rew…",
+     "url": "https://arxiv.org/abs/2612.29403v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29399",
+     "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+     "authors": "",
+     "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodi…",
+     "url": "https://arxiv.org/abs/2612.29399v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29398",
+     "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+     "authors": "",
+     "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underper…",
+     "url": "https://arxiv.org/abs/2612.29398v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29395",
+     "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+     "authors": "",
+     "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty a…",
+     "url": "https://arxiv.org/abs/2612.29395v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29393",
+     "title": "Benchmarking Embodied Fluid Intelligence",
+     "authors": "",
+     "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchma…",
+     "url": "https://arxiv.org/abs/2612.29393v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29391",
+     "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+     "authors": "",
+     "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models s…",
+     "url": "https://arxiv.org/abs/2612.29391v1",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "2612.29385",
+     "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+     "authors": "",
+     "summary": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training ob…",
+     "url": "https://arxiv.org/abs/2612.29385v1",
+     "date": "2026-12-17"
+    }
+   ],
+   "date": "2026-12-17",
+   "total": 15
+  },
+  "artificial_analysis": {
+   "name": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/",
+   "models": [
+    {
+     "name": "Claude Fable 5.2 (Max, Default Fallback)",
+     "family": "Claude Fable 5.2",
+     "creator": "Anthropic",
+     "intelligence": 61.6,
+     "price_in": 8,
+     "price_out": 40,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.3 Astra (Max)",
+     "family": "GPT-6.3 Astra",
+     "creator": "OpenAI",
+     "intelligence": 61.5,
+     "price_in": 8,
+     "price_out": 40,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Neon (Xhigh)",
+     "family": "Gemini 4 Neon",
+     "creator": "Google",
+     "intelligence": 59.1,
+     "price_in": 3,
+     "price_out": 15,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Carbon (High)",
+     "family": "Gemini 4 Carbon",
+     "creator": "Google",
+     "intelligence": 55.1,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Claude Opus 5.5 (Max, Default Fallback)",
+     "family": "Claude Opus 5.5",
+     "creator": "Anthropic",
+     "intelligence": 55.1,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini Helium (Xhigh)",
+     "family": "Gemini Helium",
+     "creator": "Google",
+     "intelligence": 54.8,
+     "price_in": 1.5,
+     "price_out": 7.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.2 Sol (Max)",
+     "family": "GPT-6.2 Sol",
+     "creator": "OpenAI",
+     "intelligence": 53.8,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+     "family": "Claude Sonnet 5.5",
+     "creator": "Anthropic",
+     "intelligence": 52.0,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Hydrogen (Xhigh)",
+     "family": "Gemini 4 Hydrogen",
+     "creator": "Google",
+     "intelligence": 49.9,
+     "price_in": 1.5,
+     "price_out": 7.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.1 Terra (Max)",
+     "family": "GPT-6.1 Terra",
+     "creator": "OpenAI",
+     "intelligence": 47.0,
+     "price_in": 1,
+     "price_out": 5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Muse Wonder Full (Max)",
+     "family": "Muse Wonder Full",
+     "creator": "Meta",
+     "intelligence": 46.5,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "Kimi K3.1 Pro",
+     "creator": "Kimi",
+     "intelligence": 43.1,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    }
+   ],
+   "all": [
+    {
+     "name": "Claude Fable 5.2 (Max, Default Fallback)",
+     "family": "Claude Fable 5.2",
+     "creator": "Anthropic",
+     "intelligence": 61.6,
+     "price_in": 8,
+     "price_out": 40,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.3 Astra (Max)",
+     "family": "GPT-6.3 Astra",
+     "creator": "OpenAI",
+     "intelligence": 61.5,
+     "price_in": 8,
+     "price_out": 40,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Neon (Xhigh)",
+     "family": "Gemini 4 Neon",
+     "creator": "Google",
+     "intelligence": 59.1,
+     "price_in": 3,
+     "price_out": 15,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Carbon (High)",
+     "family": "Gemini 4 Carbon",
+     "creator": "Google",
+     "intelligence": 55.1,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Claude Opus 5.5 (Max, Default Fallback)",
+     "family": "Claude Opus 5.5",
+     "creator": "Anthropic",
+     "intelligence": 55.1,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini Helium (Xhigh)",
+     "family": "Gemini Helium",
+     "creator": "Google",
+     "intelligence": 54.8,
+     "price_in": 1.5,
+     "price_out": 7.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.2 Sol (Max)",
+     "family": "GPT-6.2 Sol",
+     "creator": "OpenAI",
+     "intelligence": 53.8,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+     "family": "Claude Sonnet 5.5",
+     "creator": "Anthropic",
+     "intelligence": 52.0,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Gemini 4 Hydrogen (Xhigh)",
+     "family": "Gemini 4 Hydrogen",
+     "creator": "Google",
+     "intelligence": 49.9,
+     "price_in": 1.5,
+     "price_out": 7.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "GPT-6.1 Terra (Max)",
+     "family": "GPT-6.1 Terra",
+     "creator": "OpenAI",
+     "intelligence": 47.0,
+     "price_in": 1,
+     "price_out": 5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Muse Wonder Full (Max)",
+     "family": "Muse Wonder Full",
+     "creator": "Meta",
+     "intelligence": 46.5,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "family": "Kimi K3.1 Pro",
+     "creator": "Kimi",
+     "intelligence": 43.1,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "MiniMax-M4 (Max)",
+     "family": "MiniMax-M4",
+     "creator": "MiniMax",
+     "intelligence": 42.7,
+     "price_in": 0.8,
+     "price_out": 3.1,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Muse Wonder (Max)",
+     "family": "Muse Wonder",
+     "creator": "Meta",
+     "intelligence": 39.9,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1048576,
+     "open": false
+    },
+    {
+     "name": "Qwen4 Max",
+     "family": "Qwen4 Max",
+     "creator": "Alibaba",
+     "intelligence": 39.2,
+     "price_in": 1.5,
+     "price_out": 4.5,
+     "tps": null,
+     "context": 983616,
+     "open": false
+    },
+    {
+     "name": "DeepSeek V4.1 Flash 1214 (Max)",
+     "family": "DeepSeek V4.1 Flash 1214",
+     "creator": "DeepSeek",
+     "intelligence": 37.7,
+     "price_in": 0.3,
+     "price_out": 1.2,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "GLM-5.4 (Max)",
+     "family": "GLM-5.4",
+     "creator": "Z.ai",
+     "intelligence": 37.2,
+     "price_in": 1.4,
+     "price_out": 4.4,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Muse Ember 1.1 (Max)",
+     "family": "Muse Ember 1.1",
+     "creator": "Meta",
+     "intelligence": 37.1,
+     "price_in": 0.07,
+     "price_out": 0.35,
+     "tps": null,
+     "context": 1048576,
+     "open": false
+    },
+    {
+     "name": "Mistral 5 Flash (Max)",
+     "family": "Mistral 5 Flash",
+     "creator": "Mistral",
+     "intelligence": 36.7,
+     "price_in": 0.21,
+     "price_out": 0.6,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "Step 5",
+     "family": "Step 5",
+     "creator": "StepFun",
+     "intelligence": 36.5,
+     "price_in": 1,
+     "price_out": 2.7,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Amazon Ergo",
+     "family": "Amazon Ergo",
+     "creator": "Amazon",
+     "intelligence": 34.8,
+     "price_in": 1,
+     "price_out": 3,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "Claude Haiku 5.5 (Max)",
+     "family": "Claude Haiku 5.5",
+     "creator": "Anthropic",
+     "intelligence": 34.1,
+     "price_in": 0.1,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Grok 4.7 (Xhigh)",
+     "family": "Grok 4.7",
+     "creator": "SpaceXAI",
+     "intelligence": 34.0,
+     "price_in": 2,
+     "price_out": 6,
+     "tps": null,
+     "context": 500000,
+     "open": false
+    },
+    {
+     "name": "Mistral 5 Nano (Max)",
+     "family": "Mistral 5 Nano",
+     "creator": "Mistral",
+     "intelligence": 33.3,
+     "price_in": 0.105,
+     "price_out": 0.3,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "Tencent Hy4",
+     "family": "Tencent Hy4",
+     "creator": "Tencent",
+     "intelligence": 32.2,
+     "price_in": 0.834,
+     "price_out": 2.501,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
+     "name": "Muse Glimmer 1.5 (Xhigh)",
+     "family": "Muse Glimmer 1.5",
+     "creator": "Meta",
+     "intelligence": 31.0,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
+     "name": "Ling 3.2 Flash",
+     "family": "Ling 3.2 Flash",
+     "creator": "InclusionAI",
+     "intelligence": 29.5,
+     "price_in": 0.075,
+     "price_out": 0.22,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
+     "name": "ERNIE 5.5 Flash Preview",
+     "family": "ERNIE 5.5 Flash Preview",
+     "creator": "Baidu",
+     "intelligence": 28.9,
+     "price_in": 0.28,
+     "price_out": 1.13,
+     "tps": null,
+     "context": 1024000,
+     "open": true
+    },
+    {
+     "name": "Inkling 2 Small",
+     "family": "Inkling 2 Small",
+     "creator": "Thinking Machines",
+     "intelligence": 27.8,
+     "price_in": 0.3,
+     "price_out": 1,
+     "tps": null,
+     "context": 1024000,
+     "open": true
+    },
+    {
+     "name": "MiMo-V2.6-Pro",
+     "family": "MiMo-V2.6-Pro",
+     "creator": "Xiaomi",
+     "intelligence": 27.4,
+     "price_in": 0.435,
+     "price_out": 0.87,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "GLM-5.3-Flash (Max)",
+     "family": "GLM-5.3-Flash",
+     "creator": "Z.ai",
+     "intelligence": 25.9,
+     "price_in": 0.15,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "GPT-6 Luna (Max)",
+     "family": "GPT-6 Luna",
+     "creator": "OpenAI",
+     "intelligence": 24.4,
+     "price_in": 0.1,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
+     "name": "Mistral Large 4 (High)",
+     "family": "Mistral Large 4",
+     "creator": "Mistral",
+     "intelligence": 24.4,
+     "price_in": 0.7,
+     "price_out": 2.1,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "Qwen4 35B A3B (Xhigh)",
+     "family": "Qwen4 35B A3B",
+     "creator": "Alibaba",
+     "intelligence": 23.9,
+     "price_in": 0.06,
+     "price_out": 0.36,
+     "tps": null,
+     "context": 983616,
+     "open": true
+    },
+    {
+     "name": "Solar Mini 4.5",
+     "family": "Solar Mini 4.5",
+     "creator": "Upstage",
+     "intelligence": 22.7,
+     "price_in": 0.1,
+     "price_out": 0.4,
+     "tps": null,
+     "context": 524288,
+     "open": false
+    },
+    {
+     "name": "Tencent Hy4 Flash",
+     "family": "Tencent Hy4 Flash",
+     "creator": "Tencent",
+     "intelligence": 22.3,
+     "price_in": 0.07,
+     "price_out": 0.281,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
+     "name": "Inkling 2 Mini",
+     "family": "Inkling 2 Mini",
+     "creator": "Thinking Machines",
+     "intelligence": 19.0,
+     "price_in": 0.15,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1024000,
+     "open": true
+    },
+    {
+     "name": "Beam 1.0",
+     "family": "Beam 1.0",
+     "creator": "Reflection",
+     "intelligence": 15.4,
+     "price_in": 0.4,
+     "price_out": 1.2,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
+     "name": "Nemotron 3.5 Super VL",
+     "family": "Nemotron 3.5 Super VL",
+     "creator": "NVIDIA",
+     "intelligence": 12.5,
+     "price_in": 0.15,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
+     "name": "Command A+",
+     "family": "Command A+",
+     "creator": "Cohere",
+     "intelligence": 5.9,
+     "price_in": 0,
+     "price_out": 0,
+     "tps": null,
+     "context": 192000,
+     "open": true
+    },
+    {
+     "name": "North Mini Code",
+     "family": "North Mini Code",
+     "creator": "Cohere",
+     "intelligence": 3.3,
+     "price_in": 0,
+     "price_out": 0,
+     "tps": null,
+     "context": 256000,
+     "open": true
+    }
+   ],
+   "total_models": 41
+  },
+  "alphaxiv": {
+   "name": "alphaXiv",
+   "url": "https://www.alphaxiv.org/",
+   "items": [],
+   "mode": "link",
+   "note": "纯前端渲染站点，本期以论文直达链接形式呈现"
+  }
+ }
+}
