@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "stats": "3 条要闻 · 26 篇论文 · 12 个模型",
+ "date": "2026-12-22",
+ "stats": "3 条要闻 · 27 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -50,139 +50,139 @@
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.31363",
-     "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-     "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation,…",
-     "upvotes": 47,
+     "id": "2612.34628",
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most mu…",
+     "upvotes": 104,
+     "comments": 3,
+     "authors": "Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo 等 6 人",
+     "org": "MicrosoftResearch",
+     "url": "https://huggingface.co/papers/2612.34628",
+     "arxiv": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+     "id": "2612.34071",
+     "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+     "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses t…",
+     "upvotes": 33,
+     "comments": 1,
+     "authors": "Yongwei Chen, Zexin He, Zhi Hou, Xingang Pan",
+     "org": "NanyangTechnologicalUniversity",
+     "url": "https://huggingface.co/papers/2612.34071",
+     "arxiv": "https://arxiv.org/abs/2612.34071"
+    },
+    {
+     "id": "2612.34550",
+     "title": "Ichnia: From General to Medical Deep Research",
+     "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determin…",
+     "upvotes": 27,
+     "comments": 1,
+     "authors": "The Ichnia Project Team",
+     "org": "AQ-MedAI",
+     "url": "https://huggingface.co/papers/2612.34550",
+     "arxiv": "https://arxiv.org/abs/2612.34550"
+    },
+    {
+     "id": "2612.35234",
+     "title": "Keep Moving, Robot",
+     "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a …",
+     "upvotes": 24,
      "comments": 2,
-     "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang 等 12 人",
-     "org": "CASIA",
-     "url": "https://huggingface.co/papers/2612.31363",
-     "arxiv": "https://arxiv.org/abs/2612.31363"
+     "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen 等 5 人",
+     "org": "NationalUniversityofSingapore",
+     "url": "https://huggingface.co/papers/2612.35234",
+     "arxiv": "https://arxiv.org/abs/2612.35234"
     },
     {
-     "id": "2612.31262",
-     "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-     "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate dis…",
-     "upvotes": 29,
+     "id": "2612.34577",
+     "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+     "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release incl…",
+     "upvotes": 24,
      "comments": 2,
-     "authors": "Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu 等 9 人",
-     "org": "EvolventAI",
-     "url": "https://huggingface.co/papers/2612.31262",
-     "arxiv": "https://arxiv.org/abs/2612.31262"
+     "authors": "Yuheng Liu, Yuelin Xin, Baihan Yang, Chen Wang 等 7 人",
+     "org": "lllab",
+     "url": "https://huggingface.co/papers/2612.34577",
+     "arxiv": "https://arxiv.org/abs/2612.34577"
     },
     {
-     "id": "2612.30758",
-     "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-     "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost gro…",
-     "upvotes": 20,
+     "id": "2612.34082",
+     "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+     "summary": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that e…",
+     "upvotes": 14,
      "comments": 1,
-     "authors": "Pengfei Wang, Zhenwei Wang, Yijia Guo, Yang Liu 等 11 人",
-     "org": "PolyUHK",
-     "url": "https://huggingface.co/papers/2612.30758",
-     "arxiv": "https://arxiv.org/abs/2612.30758"
-    },
-    {
-     "id": "2612.30448",
-     "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
-     "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single…",
-     "upvotes": 17,
-     "comments": 1,
-     "authors": "Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei 等 6 人",
-     "org": "ustc",
-     "url": "https://huggingface.co/papers/2612.30448",
-     "arxiv": "https://arxiv.org/abs/2612.30448"
-    },
-    {
-     "id": "2612.30946",
-     "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-     "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag…",
-     "upvotes": 5,
-     "comments": 1,
-     "authors": "Danial Namazifard, Peter Schneider-Kamp, Lukas Galke Poech",
-     "org": "SDU-Denmark",
-     "url": "https://huggingface.co/papers/2612.30946",
-     "arxiv": "https://arxiv.org/abs/2612.30946"
-    },
-    {
-     "id": "2612.13841",
-     "title": "Cloning Atari Worlds: Learning Games in the Weights",
-     "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We …",
-     "upvotes": 3,
-     "comments": 1,
-     "authors": "Zaishuo Xia, Shawheen Naderi, Weyl Lu, Yubei Chen",
+     "authors": "Xuanhe Zhou, Tianjie Hu, Xusheng Xu, Xiaoxiao Hu 等 20 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.13841",
-     "arxiv": "https://arxiv.org/abs/2612.13841"
+     "url": "https://huggingface.co/papers/2612.34082",
+     "arxiv": "https://arxiv.org/abs/2612.34082"
     },
     {
-     "id": "2612.30317",
-     "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-     "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on thr…",
-     "upvotes": 2,
+     "id": "2612.33947",
+     "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+     "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely…",
+     "upvotes": 13,
      "comments": 1,
-     "authors": "Jinyu Tian",
-     "org": "Beihang",
-     "url": "https://huggingface.co/papers/2612.30317",
-     "arxiv": "https://arxiv.org/abs/2612.30317"
-    },
-    {
-     "id": "2612.30467",
-     "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-     "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retenti…",
-     "upvotes": 2,
-     "comments": 1,
-     "authors": "Jinyu Tian",
-     "org": "Beihang",
-     "url": "https://huggingface.co/papers/2612.30467",
-     "arxiv": "https://arxiv.org/abs/2612.30467"
-    },
-    {
-     "id": "2612.30215",
-     "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-     "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, …",
-     "upvotes": 2,
-     "comments": 1,
-     "authors": "Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng 等 12 人",
-     "org": "ZYT-AI",
-     "url": "https://huggingface.co/papers/2612.30215",
-     "arxiv": "https://arxiv.org/abs/2612.30215"
-    },
-    {
-     "id": "2612.31059",
-     "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-     "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assess…",
-     "upvotes": 1,
-     "comments": 1,
-     "authors": "Zikai Wang, Zhilu Zhang, Zhixiong Ma, Hongzhi Zhang 等 6 人",
+     "authors": "Deyao Hong, Yixuan Shi, Yuchun Chen, Jiayi Jiang 等 33 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.31059",
-     "arxiv": "https://arxiv.org/abs/2612.31059"
+     "url": "https://huggingface.co/papers/2612.33947",
+     "arxiv": "https://arxiv.org/abs/2612.33947"
     },
     {
-     "id": "2612.30884",
-     "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
-     "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term m…",
-     "upvotes": 1,
+     "id": "2612.35146",
+     "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+     "summary": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model us…",
+     "upvotes": 12,
      "comments": 1,
-     "authors": "Ming Xu, Yiding Sun, Linfang Shang, Lingxiang Hu 等 6 人",
-     "org": "tencent",
-     "url": "https://huggingface.co/papers/2612.30884",
-     "arxiv": "https://arxiv.org/abs/2612.30884"
+     "authors": "Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu 等 8 人",
+     "org": "hkuhk",
+     "url": "https://huggingface.co/papers/2612.35146",
+     "arxiv": "https://arxiv.org/abs/2612.35146"
     },
     {
-     "id": "2612.29867",
-     "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
-     "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling stil…",
-     "upvotes": 1,
+     "id": "2612.35477",
+     "title": "SyncStream: Implicit Two-View Video Streaming",
+     "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a se…",
+     "upvotes": 8,
      "comments": 1,
-     "authors": "Juil Koo, Jia-Wei Liu, Fu-Jen Chu, Shengyi Qian 等 6 人",
-     "org": "meta",
-     "url": "https://huggingface.co/papers/2612.29867",
-     "arxiv": "https://arxiv.org/abs/2612.29867"
+     "authors": "Edward Bartrum, Wonbong Jang, Iasonas Kokkinos, Jong Chul Ye",
+     "org": "kaist-ai",
+     "url": "https://huggingface.co/papers/2612.35477",
+     "arxiv": "https://arxiv.org/abs/2612.35477"
+    },
+    {
+     "id": "2612.35160",
+     "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+     "summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated ac…",
+     "upvotes": 4,
+     "comments": 1,
+     "authors": "Zhixin Cai, Zhangchi Feng, Yangyifei Luo, Yaowei Zheng 等 8 人",
+     "org": "Beihang",
+     "url": "https://huggingface.co/papers/2612.35160",
+     "arxiv": "https://arxiv.org/abs/2612.35160"
+    },
+    {
+     "id": "2612.35038",
+     "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+     "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied…",
+     "upvotes": 2,
+     "comments": 1,
+     "authors": "Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen 等 13 人",
+     "org": "CSU-JPG",
+     "url": "https://huggingface.co/papers/2612.35038",
+     "arxiv": "https://arxiv.org/abs/2612.35038"
+    },
+    {
+     "id": "2612.34622",
+     "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+     "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis…",
+     "upvotes": 2,
+     "comments": 1,
+     "authors": "HyWorld Team",
+     "org": "Tencent-Hunyuan",
+     "url": "https://huggingface.co/papers/2612.34622",
+     "arxiv": "https://arxiv.org/abs/2612.34622"
     }
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "stale": true
   },
   "arxiv": {
@@ -190,125 +190,144 @@
    "url": "https://arxiv.org/list/cs.AI/recent",
    "papers": [
     {
-     "id": "2612.31345",
-     "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+     "id": "2612.35528",
+     "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
      "authors": "",
-     "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a…",
-     "url": "https://arxiv.org/abs/2612.31345v1",
-     "date": "2026-12-18"
+     "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generat…",
+     "url": "https://arxiv.org/abs/2612.35528v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31328",
-     "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+     "id": "2612.35527",
+     "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
      "authors": "",
-     "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on…",
-     "url": "https://arxiv.org/abs/2612.31328v1",
-     "date": "2026-12-18"
+     "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% …",
+     "url": "https://arxiv.org/abs/2612.35527v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31313",
-     "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+     "id": "2612.35519",
+     "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
      "authors": "",
-     "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenario…",
-     "url": "https://arxiv.org/abs/2612.31313v1",
-     "date": "2026-12-18"
+     "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and…",
+     "url": "https://arxiv.org/abs/2612.35519v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31309",
-     "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+     "id": "2612.35488",
+     "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
      "authors": "",
-     "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing acti…",
-     "url": "https://arxiv.org/abs/2612.31309v1",
-     "date": "2026-12-18"
+     "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and im…",
+     "url": "https://arxiv.org/abs/2612.35488v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31275",
-     "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+     "id": "2612.35479",
+     "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
      "authors": "",
-     "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules p…",
-     "url": "https://arxiv.org/abs/2612.31275v1",
-     "date": "2026-12-18"
+     "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to bec…",
+     "url": "https://arxiv.org/abs/2612.35479v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31265",
-     "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+     "id": "2612.35462",
+     "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
      "authors": "",
-     "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective…",
-     "url": "https://arxiv.org/abs/2612.31265v1",
-     "date": "2026-12-18"
+     "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-res…",
+     "url": "https://arxiv.org/abs/2612.35462v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31237",
-     "title": "Discovery of Adversarial Endgame Chess Positions",
+     "id": "2612.35455",
+     "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
      "authors": "",
-     "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and errors are sparse, we study query-efficient…",
-     "url": "https://arxiv.org/abs/2612.31237v1",
-     "date": "2026-12-18"
+     "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can…",
+     "url": "https://arxiv.org/abs/2612.35455v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31206",
-     "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+     "id": "2612.35454",
+     "title": "Martel: A Persistent 3D World Generator",
      "authors": "",
-     "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. T…",
-     "url": "https://arxiv.org/abs/2612.31206v1",
-     "date": "2026-12-18"
+     "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generati…",
+     "url": "https://arxiv.org/abs/2612.35454v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31191",
-     "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+     "id": "2612.35449",
+     "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
      "authors": "",
-     "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically gen…",
-     "url": "https://arxiv.org/abs/2612.31191v1",
-     "date": "2026-12-18"
+     "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loo…",
+     "url": "https://arxiv.org/abs/2612.35449v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31172",
-     "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+     "id": "2612.35444",
+     "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
      "authors": "",
-     "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify…",
-     "url": "https://arxiv.org/abs/2612.31172v1",
-     "date": "2026-12-18"
+     "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect…",
+     "url": "https://arxiv.org/abs/2612.35444v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31169",
-     "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+     "id": "2612.35440",
+     "title": "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs",
      "authors": "",
-     "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost …",
-     "url": "https://arxiv.org/abs/2612.31169v1",
-     "date": "2026-12-18"
+     "summary": "Nothing in the word viscount says that it outranks baron, yet language models answer most questions about such ordered categories correctly, even though their order is a convention that cannot be read off the words. Current accounts of conc…",
+     "url": "https://arxiv.org/abs/2612.35440v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31168",
-     "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+     "id": "2612.35423",
+     "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
      "authors": "",
-     "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and …",
-     "url": "https://arxiv.org/abs/2612.31168v1",
-     "date": "2026-12-18"
+     "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant …",
+     "url": "https://arxiv.org/abs/2612.35423v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31152",
-     "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+     "id": "2612.35415",
+     "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
      "authors": "",
-     "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development af…",
-     "url": "https://arxiv.org/abs/2612.31152v1",
-     "date": "2026-12-18"
+     "summary": "Video summarization benchmarks have largely evolved along two disconnected tracks: standard summarization datasets that assume a single notion of importance, and query/text-conditioned datasets whose queries often reduce to simple object or…",
+     "url": "https://arxiv.org/abs/2612.35415v1",
+     "date": "2026-12-21"
     },
     {
-     "id": "2612.31144",
-     "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+     "id": "2612.35410",
+     "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
      "authors": "",
-     "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety …",
-     "url": "https://arxiv.org/abs/2612.31144v1",
-     "date": "2026-12-18"
+     "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely unde…",
+     "url": "https://arxiv.org/abs/2612.35410v1",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "2612.35406",
+     "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+     "authors": "",
+     "summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems …",
+     "url": "https://arxiv.org/abs/2612.35406v1",
+     "date": "2026-12-21"
     }
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "total": 15
   },
   "artificial_analysis": {
    "name": "Artificial Analysis",
    "url": "https://artificialanalysis.ai/",
    "models": [
+    {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "family": "Claude Opus 5.6",
+     "creator": "Anthropic",
+     "intelligence": 64.8,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
     {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "family": "Claude Fable 5.2",
@@ -343,20 +362,20 @@
      "open": false
     },
     {
-     "name": "Gemini 4 Carbon (High)",
-     "family": "Gemini 4 Carbon",
-     "creator": "Google",
-     "intelligence": 55.1,
-     "price_in": 4,
-     "price_out": 20,
+     "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+     "family": "Claude Sonnet 5.6",
+     "creator": "Anthropic",
+     "intelligence": 59.1,
+     "price_in": 2,
+     "price_out": 10,
      "tps": null,
      "context": 1000000,
      "open": false
     },
     {
-     "name": "Claude Opus 5.5 (Max, Default Fallback)",
-     "family": "Claude Opus 5.5",
-     "creator": "Anthropic",
+     "name": "Gemini 4 Carbon (High)",
+     "family": "Gemini 4 Carbon",
+     "creator": "Google",
      "intelligence": 55.1,
      "price_in": 4,
      "price_out": 20,
@@ -380,17 +399,6 @@
      "family": "GPT-6.2 Sol",
      "creator": "OpenAI",
      "intelligence": 53.8,
-     "price_in": 2,
-     "price_out": 10,
-     "tps": null,
-     "context": 1000000,
-     "open": false
-    },
-    {
-     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-     "family": "Claude Sonnet 5.5",
-     "creator": "Anthropic",
-     "intelligence": 52.0,
      "price_in": 2,
      "price_out": 10,
      "tps": null,
@@ -431,7 +439,7 @@
      "open": false
     },
     {
-     "name": "Kimi K3.1 Pro",
+     "name": "Kimi K3.1 Pro (Max)",
      "family": "Kimi K3.1 Pro",
      "creator": "Kimi",
      "intelligence": 43.1,
@@ -444,6 +452,17 @@
    ],
    "all": [
     {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "family": "Claude Opus 5.6",
+     "creator": "Anthropic",
+     "intelligence": 64.8,
+     "price_in": 4,
+     "price_out": 20,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "family": "Claude Fable 5.2",
      "creator": "Anthropic",
@@ -477,20 +496,20 @@
      "open": false
     },
     {
-     "name": "Gemini 4 Carbon (High)",
-     "family": "Gemini 4 Carbon",
-     "creator": "Google",
-     "intelligence": 55.1,
-     "price_in": 4,
-     "price_out": 20,
+     "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+     "family": "Claude Sonnet 5.6",
+     "creator": "Anthropic",
+     "intelligence": 59.1,
+     "price_in": 2,
+     "price_out": 10,
      "tps": null,
      "context": 1000000,
      "open": false
     },
     {
-     "name": "Claude Opus 5.5 (Max, Default Fallback)",
-     "family": "Claude Opus 5.5",
-     "creator": "Anthropic",
+     "name": "Gemini 4 Carbon (High)",
+     "family": "Gemini 4 Carbon",
+     "creator": "Google",
      "intelligence": 55.1,
      "price_in": 4,
      "price_out": 20,
@@ -514,17 +533,6 @@
      "family": "GPT-6.2 Sol",
      "creator": "OpenAI",
      "intelligence": 53.8,
-     "price_in": 2,
-     "price_out": 10,
-     "tps": null,
-     "context": 1000000,
-     "open": false
-    },
-    {
-     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-     "family": "Claude Sonnet 5.5",
-     "creator": "Anthropic",
-     "intelligence": 52.0,
      "price_in": 2,
      "price_out": 10,
      "tps": null,
@@ -565,7 +573,7 @@
      "open": false
     },
     {
-     "name": "Kimi K3.1 Pro",
+     "name": "Kimi K3.1 Pro (Max)",
      "family": "Kimi K3.1 Pro",
      "creator": "Kimi",
      "intelligence": 43.1,
@@ -574,6 +582,17 @@
      "tps": null,
      "context": 1000000,
      "open": true
+    },
+    {
+     "name": "Kimi K3.2 Flash",
+     "family": "Kimi K3.2 Flash",
+     "creator": "Kimi",
+     "intelligence": 42.9,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1048576,
+     "open": false
     },
     {
      "name": "MiniMax-M4 (Max)",
@@ -618,6 +637,17 @@
      "tps": null,
      "context": 1000000,
      "open": true
+    },
+    {
+     "name": "SubQ Savant 1.5",
+     "family": "SubQ Savant 1.5",
+     "creator": "Subquadratic",
+     "intelligence": 37.4,
+     "price_in": 0.1,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 4194304,
+     "open": false
     },
     {
      "name": "GLM-5.4 (Max)",
@@ -734,8 +764,8 @@
      "family": "Ling 3.2 Flash",
      "creator": "InclusionAI",
      "intelligence": 29.5,
-     "price_in": 0.075,
-     "price_out": 0.22,
+     "price_in": 0.3,
+     "price_out": 0.9,
      "tps": null,
      "context": 1048576,
      "open": true
@@ -855,8 +885,8 @@
      "family": "Beam 1.0",
      "creator": "Reflection",
      "intelligence": 15.4,
-     "price_in": 0.4,
-     "price_out": 1.2,
+     "price_in": 0.35,
+     "price_out": 1.1,
      "tps": null,
      "context": 1048576,
      "open": true
@@ -895,7 +925,7 @@
      "open": true
     }
    ],
-   "total_models": 41
+   "total_models": 43
   },
   "alphaxiv": {
    "name": "alphaXiv",
