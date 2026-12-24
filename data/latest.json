@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "stats": "8 条要闻 · 26 篇论文 · 12 个模型",
+ "date": "2026-12-24",
+ "stats": "3 条要闻 · 27 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,175 +45,144 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
-  "the_batch": {
-   "name": "The Batch",
-   "url": "https://www.deeplearning.ai/the-batch",
-   "issue": 384,
-   "issue_url": "https://www.deeplearning.ai/the-batch/issue-384",
-   "headline": "Issue 384",
-   "blurb": "",
-   "date": "2026-12-18",
-   "articles": [
-    {
-     "title": "Astra Costs Less, Codes Better",
-     "url": "https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better"
-    },
-    {
-     "title": "Local Models’ Shrinking Footprint",
-     "url": "https://www.deeplearning.ai/the-batch/local-models%E2%80%99-shrinking-footprint"
-    },
-    {
-     "title": "Learn More About AI With Data Points!",
-     "url": "https://www.deeplearning.ai/the-batch/learn-more-about-ai-with-data-points"
-    },
-    {
-     "title": "Google Drops the Awkward Silence",
-     "url": "https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence"
-    },
-    {
-     "title": "Recursive Self-Improvement In Practice",
-     "url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice"
-    }
-   ]
-  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.36899",
-     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-     "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle …",
-     "upvotes": 87,
+     "id": "2612.39625",
+     "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+     "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while s…",
+     "upvotes": 51,
      "comments": 1,
-     "authors": "DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma 等 14 人",
-     "org": "alibabagroup",
-     "url": "https://huggingface.co/papers/2612.36899",
-     "arxiv": "https://arxiv.org/abs/2612.36899"
+     "authors": "Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng 等 55 人",
+     "org": "inclusionAI",
+     "url": "https://huggingface.co/papers/2612.39625",
+     "arxiv": "https://arxiv.org/abs/2612.39625"
     },
     {
-     "id": "2612.37744",
-     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-     "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage…",
-     "upvotes": 32,
-     "comments": 1,
-     "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong 等 7 人",
-     "org": "Fudan-University",
-     "url": "https://huggingface.co/papers/2612.37744",
-     "arxiv": "https://arxiv.org/abs/2612.37744"
+     "id": "2612.39766",
+     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we…",
+     "upvotes": 30,
+     "comments": 2,
+     "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li 等 55 人",
+     "org": "NAIL-Group",
+     "url": "https://huggingface.co/papers/2612.39766",
+     "arxiv": "https://arxiv.org/abs/2612.39766"
     },
     {
-     "id": "2612.36998",
-     "title": "Looping Can Improve LLM Self-Assessment",
-     "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the gen…",
-     "upvotes": 31,
+     "id": "2612.38306",
+     "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+     "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps…",
+     "upvotes": 30,
      "comments": 1,
-     "authors": "Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo 等 5 人",
+     "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song 等 8 人",
+     "org": "SJTU",
+     "url": "https://huggingface.co/papers/2612.38306",
+     "arxiv": "https://arxiv.org/abs/2612.38306"
+    },
+    {
+     "id": "2612.39200",
+     "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+     "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reco…",
+     "upvotes": 21,
+     "comments": 1,
+     "authors": "Zhen Fang, Xinyu Liu, Zhiming Zhang, Yiran Zhu 等 12 人",
      "org": "",
-     "url": "https://huggingface.co/papers/2612.36998",
-     "arxiv": "https://arxiv.org/abs/2612.36998"
+     "url": "https://huggingface.co/papers/2612.39200",
+     "arxiv": "https://arxiv.org/abs/2612.39200"
     },
     {
-     "id": "2612.36271",
-     "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-     "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone…",
-     "upvotes": 24,
-     "comments": 1,
-     "authors": "MinKyu Lee, Eunseo Koh, Kangmin Seo, Hyun-Cheol Kim 等 6 人",
-     "org": "skku",
-     "url": "https://huggingface.co/papers/2612.36271",
-     "arxiv": "https://arxiv.org/abs/2612.36271"
-    },
-    {
-     "id": "2612.37602",
-     "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-     "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experime…",
-     "upvotes": 20,
-     "comments": 1,
-     "authors": "Wangyu Feng, Ziyu Chen, Zheyuan Yang, Caiyu Qu 等 7 人",
-     "org": "yale-nlp",
-     "url": "https://huggingface.co/papers/2612.37602",
-     "arxiv": "https://arxiv.org/abs/2612.37602"
-    },
-    {
-     "id": "2612.37737",
-     "title": "VOVR: Effective Vision-Only Video Restoration",
-     "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, th…",
-     "upvotes": 18,
-     "comments": 1,
-     "authors": "Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu 等 6 人",
-     "org": "PolyUHK",
-     "url": "https://huggingface.co/papers/2612.37737",
-     "arxiv": "https://arxiv.org/abs/2612.37737"
-    },
-    {
-     "id": "2612.36757",
-     "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-     "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pa…",
+     "id": "2612.38455",
+     "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+     "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density gro…",
      "upvotes": 17,
      "comments": 1,
-     "authors": "Yuheng Liu, Xinke Li, Lingxiao Li, Ning Yu 等 8 人",
-     "org": "netflix",
-     "url": "https://huggingface.co/papers/2612.36757",
-     "arxiv": "https://arxiv.org/abs/2612.36757"
-    },
-    {
-     "id": "2612.36781",
-     "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
-     "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action…",
-     "upvotes": 12,
-     "comments": 1,
-     "authors": "Zeyuan He, Tianjia Liu, Yang-Tian Sun, Zehuan Huang 等 8 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.36781",
-     "arxiv": "https://arxiv.org/abs/2612.36781"
-    },
-    {
-     "id": "2612.36522",
-     "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
-     "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into o…",
-     "upvotes": 12,
-     "comments": 1,
-     "authors": "Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang 等 11 人",
+     "authors": "Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi 等 8 人",
      "org": "zju",
-     "url": "https://huggingface.co/papers/2612.36522",
-     "arxiv": "https://arxiv.org/abs/2612.36522"
+     "url": "https://huggingface.co/papers/2612.38455",
+     "arxiv": "https://arxiv.org/abs/2612.38455"
     },
     {
-     "id": "2612.37516",
-     "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-     "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare model…",
+     "id": "2612.38446",
+     "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+     "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of t…",
+     "upvotes": 13,
+     "comments": 1,
+     "authors": "Tianshan Zhang, Arsh Chawla, Akira Zhao, Yue Yang 等 6 人",
+     "org": "Maincode",
+     "url": "https://huggingface.co/papers/2612.38446",
+     "arxiv": "https://arxiv.org/abs/2612.38446"
+    },
+    {
+     "id": "2612.38570",
+     "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+     "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving the…",
+     "upvotes": 12,
+     "comments": 1,
+     "authors": "Tianyi Tang, Yuyang Li, Jie-Jing Shao, Haiyan Yin",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.38570",
+     "arxiv": "https://arxiv.org/abs/2612.38570"
+    },
+    {
+     "id": "2612.38500",
+     "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+     "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long…",
+     "upvotes": 12,
+     "comments": 1,
+     "authors": "Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang 等 12 人",
+     "org": "Qwen",
+     "url": "https://huggingface.co/papers/2612.38500",
+     "arxiv": "https://arxiv.org/abs/2612.38500"
+    },
+    {
+     "id": "2612.38982",
+     "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+     "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where st…",
      "upvotes": 9,
      "comments": 1,
-     "authors": "Xingwu Zhang, Jingyi Zhang, Yuxi Wei, Fan Feng 等 11 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.37516",
-     "arxiv": "https://arxiv.org/abs/2612.37516"
+     "authors": "Taekhyun Park, Minseop Kim, Sunghyun Sim, Hyerim Bae",
+     "org": "BAELABPNU",
+     "url": "https://huggingface.co/papers/2612.38982",
+     "arxiv": "https://arxiv.org/abs/2612.38982"
     },
     {
-     "id": "2612.36561",
-     "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
-     "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rig…",
-     "upvotes": 5,
+     "id": "2612.38896",
+     "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+     "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: …",
+     "upvotes": 7,
      "comments": 1,
-     "authors": "Yifan Lu, Haolin Yang, Ziyun Zou, Adinath Madhavrao Dukre 等 11 人",
-     "org": "MBZUAI-GenMI",
-     "url": "https://huggingface.co/papers/2612.36561",
-     "arxiv": "https://arxiv.org/abs/2612.36561"
+     "authors": "Shuyao Xu, Xinyu Zhu, Wei-Lin Chen, Zhepei Wei 等 9 人",
+     "org": "StanfordUniversity",
+     "url": "https://huggingface.co/papers/2612.38896",
+     "arxiv": "https://arxiv.org/abs/2612.38896"
     },
     {
-     "id": "2612.37754",
-     "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-     "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model…",
-     "upvotes": 4,
+     "id": "2612.38632",
+     "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+     "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D s…",
+     "upvotes": 6,
      "comments": 1,
-     "authors": "Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim 等 8 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.37754",
-     "arxiv": "https://arxiv.org/abs/2612.37754"
+     "authors": "Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss 等 24 人",
+     "org": "meta",
+     "url": "https://huggingface.co/papers/2612.38632",
+     "arxiv": "https://arxiv.org/abs/2612.38632"
+    },
+    {
+     "id": "2612.39604",
+     "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+     "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynam…",
+     "upvotes": 6,
+     "comments": 1,
+     "authors": "Zhengxuan Wei, Hanzhuo Huang, Xinghui Li, Xu Guo 等 8 人",
+     "org": "NJU",
+     "url": "https://huggingface.co/papers/2612.39604",
+     "arxiv": "https://arxiv.org/abs/2612.39604"
     }
    ],
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "stale": true
   },
   "arxiv": {
@@ -221,119 +190,127 @@
    "url": "https://arxiv.org/list/cs.AI/recent",
    "papers": [
     {
-     "id": "2612.37735",
-     "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+     "id": "2612.39769",
+     "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
      "authors": "",
-     "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce tradition…",
-     "url": "https://arxiv.org/abs/2612.37735v1",
-     "date": "2026-12-22"
+     "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alo…",
+     "url": "https://arxiv.org/abs/2612.39769v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37731",
-     "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+     "id": "2612.39768",
+     "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
      "authors": "",
-     "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cu…",
-     "url": "https://arxiv.org/abs/2612.37731v1",
-     "date": "2026-12-22"
+     "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remain…",
+     "url": "https://arxiv.org/abs/2612.39768v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37726",
-     "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+     "id": "2612.39754",
+     "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
      "authors": "",
-     "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researche…",
-     "url": "https://arxiv.org/abs/2612.37726v1",
-     "date": "2026-12-22"
+     "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request lea…",
+     "url": "https://arxiv.org/abs/2612.39754v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37697",
-     "title": "VoxWM: A Self-Evolving Voxel World Model",
+     "id": "2612.39749",
+     "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
      "authors": "",
-     "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance ins…",
-     "url": "https://arxiv.org/abs/2612.37697v1",
-     "date": "2026-12-22"
+     "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bou…",
+     "url": "https://arxiv.org/abs/2612.39749v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37674",
-     "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+     "id": "2612.39744",
+     "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
      "authors": "",
-     "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We stud…",
-     "url": "https://arxiv.org/abs/2612.37674v1",
-     "date": "2026-12-22"
+     "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the ag…",
+     "url": "https://arxiv.org/abs/2612.39744v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37660",
-     "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+     "id": "2612.39741",
+     "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
      "authors": "",
-     "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filt…",
-     "url": "https://arxiv.org/abs/2612.37660v1",
-     "date": "2026-12-22"
+     "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account fo…",
+     "url": "https://arxiv.org/abs/2612.39741v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37647",
-     "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+     "id": "2612.39739",
+     "title": "The Harness: One Agent Harness for Anything that Acts",
      "authors": "",
-     "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To ena…",
-     "url": "https://arxiv.org/abs/2612.37647v1",
-     "date": "2026-12-22"
+     "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action…",
+     "url": "https://arxiv.org/abs/2612.39739v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37644",
-     "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+     "id": "2612.39708",
+     "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
      "authors": "",
-     "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine worke…",
-     "url": "https://arxiv.org/abs/2612.37644v1",
-     "date": "2026-12-22"
+     "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We presen…",
+     "url": "https://arxiv.org/abs/2612.39708v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37619",
-     "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+     "id": "2612.39703",
+     "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
      "authors": "",
-     "summary": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predi…",
-     "url": "https://arxiv.org/abs/2612.37619v1",
-     "date": "2026-12-22"
+     "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training dat…",
+     "url": "https://arxiv.org/abs/2612.39703v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37618",
-     "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+     "id": "2612.39702",
+     "title": "ResearchTree: Measuring the Research Horizon of Language Models",
      "authors": "",
-     "summary": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which c…",
-     "url": "https://arxiv.org/abs/2612.37618v1",
-     "date": "2026-12-22"
+     "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of s…",
+     "url": "https://arxiv.org/abs/2612.39702v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37611",
-     "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+     "id": "2612.39699",
+     "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
      "authors": "",
-     "summary": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 p…",
-     "url": "https://arxiv.org/abs/2612.37611v1",
-     "date": "2026-12-22"
+     "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-c…",
+     "url": "https://arxiv.org/abs/2612.39699v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37610",
-     "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+     "id": "2612.39690",
+     "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
      "authors": "",
-     "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interacti…",
-     "url": "https://arxiv.org/abs/2612.37610v1",
-     "date": "2026-12-22"
+     "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master …",
+     "url": "https://arxiv.org/abs/2612.39690v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37607",
-     "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+     "id": "2612.39668",
+     "title": "WSDM Cup: Writing Agents for Community Notes",
      "authors": "",
-     "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is c…",
-     "url": "https://arxiv.org/abs/2612.37607v1",
-     "date": "2026-12-22"
+     "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and…",
+     "url": "https://arxiv.org/abs/2612.39668v1",
+     "date": "2026-12-23"
     },
     {
-     "id": "2612.37605",
-     "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+     "id": "2612.39664",
+     "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
      "authors": "",
-     "summary": "Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, …",
-     "url": "https://arxiv.org/abs/2612.37605v1",
-     "date": "2026-12-22"
+     "summary": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability,…",
+     "url": "https://arxiv.org/abs/2612.39664v1",
+     "date": "2026-12-23"
+    },
+    {
+     "id": "2612.39658",
+     "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+     "authors": "",
+     "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completi…",
+     "url": "https://arxiv.org/abs/2612.39658v1",
+     "date": "2026-12-23"
     }
    ],
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "total": 15
   },
   "artificial_analysis": {
@@ -344,7 +321,7 @@
      "name": "Claude Opus 5.6 (Max, Default Fallback)",
      "family": "Claude Opus 5.6",
      "creator": "Anthropic",
-     "intelligence": 64.8,
+     "intelligence": 65.2,
      "price_in": 4,
      "price_out": 20,
      "tps": null,
@@ -355,7 +332,7 @@
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "family": "Claude Fable 5.2",
      "creator": "Anthropic",
-     "intelligence": 61.6,
+     "intelligence": 61.9,
      "price_in": 8,
      "price_out": 40,
      "tps": null,
@@ -377,7 +354,7 @@
      "name": "Gemini 4 Neon (Xhigh)",
      "family": "Gemini 4 Neon",
      "creator": "Google",
-     "intelligence": 59.1,
+     "intelligence": 59.4,
      "price_in": 3,
      "price_out": 15,
      "tps": null,
@@ -388,7 +365,7 @@
      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
      "family": "Claude Sonnet 5.6",
      "creator": "Anthropic",
-     "intelligence": 59.1,
+     "intelligence": 59.3,
      "price_in": 2,
      "price_out": 10,
      "tps": null,
@@ -399,7 +376,7 @@
      "name": "Gemini 4 Carbon (High)",
      "family": "Gemini 4 Carbon",
      "creator": "Google",
-     "intelligence": 55.1,
+     "intelligence": 55.3,
      "price_in": 4,
      "price_out": 20,
      "tps": null,
@@ -410,7 +387,7 @@
      "name": "Gemini Helium (Xhigh)",
      "family": "Gemini Helium",
      "creator": "Google",
-     "intelligence": 54.8,
+     "intelligence": 55.3,
      "price_in": 1.5,
      "price_out": 7.5,
      "tps": null,
@@ -432,7 +409,7 @@
      "name": "Gemini 4 Hydrogen (Xhigh)",
      "family": "Gemini 4 Hydrogen",
      "creator": "Google",
-     "intelligence": 49.9,
+     "intelligence": 50.9,
      "price_in": 1.5,
      "price_out": 7.5,
      "tps": null,
@@ -443,7 +420,7 @@
      "name": "GPT-6.1 Terra (Max)",
      "family": "GPT-6.1 Terra",
      "creator": "OpenAI",
-     "intelligence": 47.0,
+     "intelligence": 47.1,
      "price_in": 1,
      "price_out": 5,
      "tps": null,
@@ -462,15 +439,15 @@
      "open": false
     },
     {
-     "name": "Kimi K3.1 Pro (Max)",
-     "family": "Kimi K3.1 Pro",
+     "name": "Kimi K3.2 Flash (Max)",
+     "family": "Kimi K3.2 Flash",
      "creator": "Kimi",
-     "intelligence": 43.1,
-     "price_in": 2,
-     "price_out": 10,
+     "intelligence": 43.7,
+     "price_in": 0.3,
+     "price_out": 1.2,
      "tps": null,
-     "context": 1000000,
-     "open": true
+     "context": 1048576,
+     "open": false
     }
    ],
    "all": [
@@ -478,7 +455,7 @@
      "name": "Claude Opus 5.6 (Max, Default Fallback)",
      "family": "Claude Opus 5.6",
      "creator": "Anthropic",
-     "intelligence": 64.8,
+     "intelligence": 65.2,
      "price_in": 4,
      "price_out": 20,
      "tps": null,
@@ -489,7 +466,7 @@
      "name": "Claude Fable 5.2 (Max, Default Fallback)",
      "family": "Claude Fable 5.2",
      "creator": "Anthropic",
-     "intelligence": 61.6,
+     "intelligence": 61.9,
      "price_in": 8,
      "price_out": 40,
      "tps": null,
@@ -511,7 +488,7 @@
      "name": "Gemini 4 Neon (Xhigh)",
      "family": "Gemini 4 Neon",
      "creator": "Google",
-     "intelligence": 59.1,
+     "intelligence": 59.4,
      "price_in": 3,
      "price_out": 15,
      "tps": null,
@@ -522,7 +499,7 @@
      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
      "family": "Claude Sonnet 5.6",
      "creator": "Anthropic",
-     "intelligence": 59.1,
+     "intelligence": 59.3,
      "price_in": 2,
      "price_out": 10,
      "tps": null,
@@ -533,7 +510,7 @@
      "name": "Gemini 4 Carbon (High)",
      "family": "Gemini 4 Carbon",
      "creator": "Google",
-     "intelligence": 55.1,
+     "intelligence": 55.3,
      "price_in": 4,
      "price_out": 20,
      "tps": null,
@@ -544,7 +521,7 @@
      "name": "Gemini Helium (Xhigh)",
      "family": "Gemini Helium",
      "creator": "Google",
-     "intelligence": 54.8,
+     "intelligence": 55.3,
      "price_in": 1.5,
      "price_out": 7.5,
      "tps": null,
@@ -566,7 +543,7 @@
      "name": "Gemini 4 Hydrogen (Xhigh)",
      "family": "Gemini 4 Hydrogen",
      "creator": "Google",
-     "intelligence": 49.9,
+     "intelligence": 50.9,
      "price_in": 1.5,
      "price_out": 7.5,
      "tps": null,
@@ -577,7 +554,7 @@
      "name": "GPT-6.1 Terra (Max)",
      "family": "GPT-6.1 Terra",
      "creator": "OpenAI",
-     "intelligence": 47.0,
+     "intelligence": 47.1,
      "price_in": 1,
      "price_out": 5,
      "tps": null,
@@ -596,21 +573,10 @@
      "open": false
     },
     {
-     "name": "Kimi K3.1 Pro (Max)",
-     "family": "Kimi K3.1 Pro",
-     "creator": "Kimi",
-     "intelligence": 43.1,
-     "price_in": 2,
-     "price_out": 10,
-     "tps": null,
-     "context": 1000000,
-     "open": true
-    },
-    {
      "name": "Kimi K3.2 Flash (Max)",
      "family": "Kimi K3.2 Flash",
      "creator": "Kimi",
-     "intelligence": 42.9,
+     "intelligence": 43.7,
      "price_in": 0.3,
      "price_out": 1.2,
      "tps": null,
@@ -621,7 +587,7 @@
      "name": "MiniMax-M4 (Max)",
      "family": "MiniMax-M4",
      "creator": "MiniMax",
-     "intelligence": 42.7,
+     "intelligence": 43.4,
      "price_in": 0.8,
      "price_out": 3.1,
      "tps": null,
@@ -629,10 +595,21 @@
      "open": false
     },
     {
+     "name": "Kimi K3.1 Pro (Max)",
+     "family": "Kimi K3.1 Pro",
+     "creator": "Kimi",
+     "intelligence": 43.2,
+     "price_in": 2,
+     "price_out": 10,
+     "tps": null,
+     "context": 1000000,
+     "open": true
+    },
+    {
      "name": "Muse Wonder (Max)",
      "family": "Muse Wonder",
      "creator": "Meta",
-     "intelligence": 39.9,
+     "intelligence": 40.3,
      "price_in": 4,
      "price_out": 20,
      "tps": null,
@@ -640,21 +617,10 @@
      "open": false
     },
     {
-     "name": "Qwen4 Max",
-     "family": "Qwen4 Max",
-     "creator": "Alibaba",
-     "intelligence": 39.2,
-     "price_in": 1.5,
-     "price_out": 4.5,
-     "tps": null,
-     "context": 983616,
-     "open": false
-    },
-    {
      "name": "DeepSeek V4.1 Flash 1214 (Max)",
      "family": "DeepSeek V4.1 Flash 1214",
      "creator": "DeepSeek",
-     "intelligence": 37.7,
+     "intelligence": 39.6,
      "price_in": 0.3,
      "price_out": 1.2,
      "tps": null,
@@ -662,14 +628,36 @@
      "open": true
     },
     {
+     "name": "Qwen4 Max",
+     "family": "Qwen4 Max",
+     "creator": "Alibaba",
+     "intelligence": 39.4,
+     "price_in": 1.5,
+     "price_out": 4.5,
+     "tps": null,
+     "context": 983616,
+     "open": false
+    },
+    {
      "name": "SubQ Savant 1.5",
      "family": "SubQ Savant 1.5",
      "creator": "Subquadratic",
-     "intelligence": 37.4,
+     "intelligence": 37.5,
      "price_in": 0.1,
      "price_out": 0.5,
      "tps": null,
      "context": 4194304,
+     "open": false
+    },
+    {
+     "name": "Muse Ember 1.1 (Max)",
+     "family": "Muse Ember 1.1",
+     "creator": "Meta",
+     "intelligence": 37.4,
+     "price_in": 0.07,
+     "price_out": 0.35,
+     "tps": null,
+     "context": 1048576,
      "open": false
     },
     {
@@ -681,18 +669,7 @@
      "price_out": 4.4,
      "tps": null,
      "context": 1000000,
-     "open": false
-    },
-    {
-     "name": "Muse Ember 1.1 (Max)",
-     "family": "Muse Ember 1.1",
-     "creator": "Meta",
-     "intelligence": 37.1,
-     "price_in": 0.07,
-     "price_out": 0.35,
-     "tps": null,
-     "context": 1048576,
-     "open": false
+     "open": true
     },
     {
      "name": "Mistral 5 Flash (Max)",
@@ -709,7 +686,7 @@
      "name": "Step 5",
      "family": "Step 5",
      "creator": "StepFun",
-     "intelligence": 36.5,
+     "intelligence": 36.6,
      "price_in": 1,
      "price_out": 2.7,
      "tps": null,
@@ -720,7 +697,7 @@
      "name": "Amazon Ergo",
      "family": "Amazon Ergo",
      "creator": "Amazon",
-     "intelligence": 34.8,
+     "intelligence": 35.1,
      "price_in": 1,
      "price_out": 3,
      "tps": null,
@@ -728,21 +705,10 @@
      "open": true
     },
     {
-     "name": "Claude Haiku 5.5 (Max)",
-     "family": "Claude Haiku 5.5",
-     "creator": "Anthropic",
-     "intelligence": 34.1,
-     "price_in": 0.1,
-     "price_out": 0.5,
-     "tps": null,
-     "context": 1000000,
-     "open": false
-    },
-    {
      "name": "Grok 4.7 (Xhigh)",
      "family": "Grok 4.7",
      "creator": "SpaceXAI",
-     "intelligence": 34.0,
+     "intelligence": 34.4,
      "price_in": 2,
      "price_out": 6,
      "tps": null,
@@ -750,10 +716,21 @@
      "open": false
     },
     {
+     "name": "Claude Haiku 5.5 (Max)",
+     "family": "Claude Haiku 5.5",
+     "creator": "Anthropic",
+     "intelligence": 34.2,
+     "price_in": 0.1,
+     "price_out": 0.5,
+     "tps": null,
+     "context": 1000000,
+     "open": false
+    },
+    {
      "name": "Mistral 5 Nano (Max)",
      "family": "Mistral 5 Nano",
      "creator": "Mistral",
-     "intelligence": 33.3,
+     "intelligence": 33.5,
      "price_in": 0.105,
      "price_out": 0.3,
      "tps": null,
@@ -808,7 +785,7 @@
      "name": "Inkling 2 Small",
      "family": "Inkling 2 Small",
      "creator": "Thinking Machines",
-     "intelligence": 27.8,
+     "intelligence": 27.9,
      "price_in": 0.3,
      "price_out": 1,
      "tps": null,
@@ -819,7 +796,7 @@
      "name": "MiMo-V2.6-Pro",
      "family": "MiMo-V2.6-Pro",
      "creator": "Xiaomi",
-     "intelligence": 27.4,
+     "intelligence": 27.5,
      "price_in": 0.435,
      "price_out": 0.87,
      "tps": null,
@@ -863,7 +840,7 @@
      "name": "Qwen4 35B A3B (Xhigh)",
      "family": "Qwen4 35B A3B",
      "creator": "Alibaba",
-     "intelligence": 23.9,
+     "intelligence": 24.0,
      "price_in": 0.06,
      "price_out": 0.36,
      "tps": null,
@@ -874,7 +851,7 @@
      "name": "Solar Mini 4.5",
      "family": "Solar Mini 4.5",
      "creator": "Upstage",
-     "intelligence": 22.7,
+     "intelligence": 22.8,
      "price_in": 0.1,
      "price_out": 0.4,
      "tps": null,
