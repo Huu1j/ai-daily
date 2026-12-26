@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "stats": "3 条要闻 · 25 篇论文 · 12 个模型",
+ "date": "2026-12-26",
+ "stats": "8 条要闻 · 25 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -45,38 +45,80 @@
    "stale": true,
    "latest_date": "2026-09-09"
   },
+  "the_batch": {
+   "name": "The Batch",
+   "url": "https://www.deeplearning.ai/the-batch",
+   "issue": 384,
+   "issue_url": "https://www.deeplearning.ai/the-batch/issue-384",
+   "headline": "Issue 384",
+   "blurb": "",
+   "date": "2026-12-18",
+   "articles": [
+    {
+     "title": "Astra Costs Less, Codes Better",
+     "url": "https://www.deeplearning.ai/the-batch/astra-costs-less-codes-better"
+    },
+    {
+     "title": "Local Models’ Shrinking Footprint",
+     "url": "https://www.deeplearning.ai/the-batch/local-models%E2%80%99-shrinking-footprint"
+    },
+    {
+     "title": "Learn More About AI With Data Points!",
+     "url": "https://www.deeplearning.ai/the-batch/learn-more-about-ai-with-data-points"
+    },
+    {
+     "title": "Google Drops the Awkward Silence",
+     "url": "https://www.deeplearning.ai/the-batch/google-drops-the-awkward-silence"
+    },
+    {
+     "title": "Recursive Self-Improvement In Practice",
+     "url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice"
+    }
+   ]
+  },
   "hf_papers": {
    "name": "Hugging Face Daily Papers",
    "url": "https://huggingface.co/papers",
    "papers": [
     {
-     "id": "2612.31967",
-     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-     "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outli…",
-     "upvotes": 65,
-     "comments": 1,
-     "authors": "Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan 等 12 人",
-     "org": "",
-     "url": "https://huggingface.co/papers/2612.31967",
-     "arxiv": "https://arxiv.org/abs/2612.31967"
+     "id": "2612.41450",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb…",
+     "upvotes": 176,
+     "comments": 2,
+     "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie 等 62 人",
+     "org": "NAIL-Group",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "arxiv": "https://arxiv.org/abs/2612.41450"
     },
     {
      "id": "2612.41291",
      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken f…",
-     "upvotes": 30,
-     "comments": 1,
+     "upvotes": 137,
+     "comments": 2,
      "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang 等 93 人",
      "org": "suyoumo",
      "url": "https://huggingface.co/papers/2612.41291",
      "arxiv": "https://arxiv.org/abs/2612.41291"
     },
     {
+     "id": "2612.31967",
+     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+     "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outli…",
+     "upvotes": 79,
+     "comments": 2,
+     "authors": "Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan 等 12 人",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.31967",
+     "arxiv": "https://arxiv.org/abs/2612.31967"
+    },
+    {
      "id": "2612.41368",
      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad…",
-     "upvotes": 27,
-     "comments": 1,
+     "upvotes": 31,
+     "comments": 2,
      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan 等 11 人",
      "org": "Kling-Keye",
      "url": "https://huggingface.co/papers/2612.41368",
@@ -87,7 +129,7 @@
      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
      "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, …",
      "upvotes": 24,
-     "comments": 1,
+     "comments": 2,
      "authors": "Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen 等 10 人",
      "org": "showlab",
      "url": "https://huggingface.co/papers/2612.41443",
@@ -97,30 +139,19 @@
      "id": "2612.40964",
      "title": "MoRA-World: A World Robots Can Practice In",
      "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. …",
-     "upvotes": 15,
-     "comments": 1,
+     "upvotes": 17,
+     "comments": 2,
      "authors": "Ye Fang, Shuai Yang, Xin Ma, Yixuan Li 等 28 人",
      "org": "morphi-ai",
      "url": "https://huggingface.co/papers/2612.40964",
      "arxiv": "https://arxiv.org/abs/2612.40964"
     },
     {
-     "id": "2612.41450",
-     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb…",
-     "upvotes": 13,
-     "comments": 1,
-     "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie 等 62 人",
-     "org": "NAIL-Group",
-     "url": "https://huggingface.co/papers/2612.41450",
-     "arxiv": "https://arxiv.org/abs/2612.41450"
-    },
-    {
      "id": "2612.41441",
      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajec…",
-     "upvotes": 11,
-     "comments": 1,
+     "upvotes": 15,
+     "comments": 2,
      "authors": "Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue 等 8 人",
      "org": "cvml-illinois",
      "url": "https://huggingface.co/papers/2612.41441",
@@ -130,8 +161,8 @@
      "id": "2612.41454",
      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on…",
-     "upvotes": 11,
-     "comments": 1,
+     "upvotes": 13,
+     "comments": 4,
      "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu 等 9 人",
      "org": "ipplab",
      "url": "https://huggingface.co/papers/2612.41454",
@@ -141,30 +172,19 @@
      "id": "2612.41057",
      "title": "Nesterov Policy Optimization",
      "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy stalenes…",
-     "upvotes": 9,
-     "comments": 1,
+     "upvotes": 13,
+     "comments": 2,
      "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu 等 11 人",
      "org": "MicrosoftResearch",
      "url": "https://huggingface.co/papers/2612.41057",
      "arxiv": "https://arxiv.org/abs/2612.41057"
     },
     {
-     "id": "2612.41332",
-     "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-     "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition…",
-     "upvotes": 8,
-     "comments": 2,
-     "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu 等 10 人",
-     "org": "Qwen",
-     "url": "https://huggingface.co/papers/2612.41332",
-     "arxiv": "https://arxiv.org/abs/2612.41332"
-    },
-    {
      "id": "2612.40502",
      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two…",
-     "upvotes": 7,
-     "comments": 2,
+     "upvotes": 11,
+     "comments": 4,
      "authors": "Lucian Bicsi",
      "org": "",
      "url": "https://huggingface.co/papers/2612.40502",
@@ -174,12 +194,23 @@
      "id": "2612.40097",
      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding o…",
-     "upvotes": 6,
-     "comments": 1,
+     "upvotes": 10,
+     "comments": 3,
      "authors": "Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li 等 6 人",
      "org": "szucn",
      "url": "https://huggingface.co/papers/2612.40097",
      "arxiv": "https://arxiv.org/abs/2612.40097"
+    },
+    {
+     "id": "2612.41332",
+     "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+     "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition…",
+     "upvotes": 8,
+     "comments": 3,
+     "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu 等 10 人",
+     "org": "Qwen",
+     "url": "https://huggingface.co/papers/2612.41332",
+     "arxiv": "https://arxiv.org/abs/2612.41332"
     }
    ],
    "date": "2026-12-24",
@@ -590,6 +621,17 @@
      "open": true
     },
     {
+     "name": "Ling 3.3 Flash",
+     "family": "Ling 3.3 Flash",
+     "creator": "InclusionAI",
+     "intelligence": 41.1,
+     "price_in": null,
+     "price_out": null,
+     "tps": null,
+     "context": 1048576,
+     "open": true
+    },
+    {
      "name": "Muse Wonder (Max)",
      "family": "Muse Wonder",
      "creator": "Meta",
@@ -909,7 +951,7 @@
      "open": true
     }
    ],
-   "total_models": 43
+   "total_models": 44
   },
   "alphaxiv": {
    "name": "alphaXiv",
