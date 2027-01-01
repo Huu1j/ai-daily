@@ -1,9 +1,10 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "models": {
   "Claude Opus 5.6": 65.2,
   "Claude Fable 5.2": 61.9,
   "GPT-6.3 Astra": 61.5,
+  "Grok 5": 59.8,
   "Gemini 4 Neon": 59.4,
   "Claude Sonnet 5.6": 59.3,
   "Gemini 4 Carbon": 55.3,
@@ -25,10 +26,9 @@
   "Mistral 5 Flash": 36.7,
   "Step 5": 36.6,
   "Amazon Ergo": 35.1,
-  "Grok 4.7": 34.4,
   "Claude Haiku 5.5": 34.2,
   "Mistral 5 Nano": 33.5,
-  "Xing4.1-flash": 32.6,
+  "Xing4.1-Flash": 32.6,
   "Tencent Hy4": 32.2,
   "Muse Glimmer 1.5": 31.0,
   "ERNIE 5.5 Flash Preview": 28.9,
