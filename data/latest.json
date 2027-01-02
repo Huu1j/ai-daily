@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "stats": "3 条要闻 · 18 篇论文 · 12 个模型",
+ "date": "2027-01-02",
+ "stats": "3 条要闻 · 20 篇论文 · 12 个模型",
  "sources": {
   "smolai": {
    "name": "AINews (smol.ai)",
@@ -53,18 +53,29 @@
      "id": "2612.51192",
      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen t…",
-     "upvotes": 24,
-     "comments": 1,
+     "upvotes": 41,
+     "comments": 4,
      "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He 等 11 人",
      "org": "Amazon-FAR",
      "url": "https://huggingface.co/papers/2612.51192",
      "arxiv": "https://arxiv.org/abs/2612.51192"
     },
     {
+     "id": "2612.49973",
+     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+     "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor.…",
+     "upvotes": 28,
+     "comments": 2,
+     "authors": "Cai Xu, Zheyuan Yang, Yilun Zhao",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.49973",
+     "arxiv": "https://arxiv.org/abs/2612.49973"
+    },
+    {
      "id": "2612.51119",
      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive t…",
-     "upvotes": 18,
+     "upvotes": 22,
      "comments": 2,
      "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou 等 11 人",
      "org": "",
@@ -72,11 +83,22 @@
      "arxiv": "https://arxiv.org/abs/2612.51119"
     },
     {
+     "id": "2612.51060",
+     "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+     "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterog…",
+     "upvotes": 2,
+     "comments": 2,
+     "authors": "Eyüpcan Çelik, Mehmet Kemal Güllü",
+     "org": "",
+     "url": "https://huggingface.co/papers/2612.51060",
+     "arxiv": "https://arxiv.org/abs/2612.51060"
+    },
+    {
      "id": "2612.50249",
      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
      "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operator…",
-     "upvotes": 1,
-     "comments": 1,
+     "upvotes": 2,
+     "comments": 2,
      "authors": "Qing Xu, Zhen Chen",
      "org": "",
      "url": "https://huggingface.co/papers/2612.50249",
